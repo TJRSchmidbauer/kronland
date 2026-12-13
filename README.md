@@ -45,3 +45,5 @@ Für die Entwicklung gibt es `npm run dev`. Offlinebetrieb nur mit dem Produktio
 Bei laufender Vorschau prüft `python tests/e2e/atlas.py` zusätzlich alle Ortsdossiers und den Neustart nach WebGL-Verlust. Für beide Tests kann KRONLAND_URL die lokale Vorschauadresse ersetzen. `python tests/e2e/stress.py` baut einen separaten, temporären 350-Orte-Datensatz und startet einen eigenen lokalen Prüfserver.
 
 Der Atlas zeigt Gelände und Gewässer auf Basis von Natural Earth. Über die Minikarte mit sichtbarem Ausschnitt lässt sich die Hauptkarte zentrieren. Die Erzeugung der lokalen Kartenplatten ist unter [scripts/plates](scripts/plates/README.md) beschrieben.
+
+Im Atlas blendet **Wege** eine separate Ebene für drei Verkehrsverbindungen ein. Über die Liste lässt sich ein Korridor hervorheben und seine Fundstelle lesen. Die gezeichneten Linien sind schematisch. [Historische Recherche](research/verkehrsbelege.md)

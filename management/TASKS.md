@@ -52,3 +52,10 @@ Stand nach PR #7. K001 nachgewiesen. K002 in Arbeit. K003 für das technische Gr
 | P01b-Recht | A01 dossiers · Erfurt und Meißen in data/history/, research/ | Stadtchronik und Biografien | 26b7973, örtliche Rechte und Dombau weiter offen |
 | P01b-Wirtschaft | A01 history · München, Krems und Venedig in data/history/ | Institutionelle Orts- und Regionalbelege | 0c62b97, vier eingeschränkte Wirtschaftsbelege |
 | P09a | A00 · src/ui/dossier.ts, src/app/, index.html, tests/e2e/atlas.py | Quellenregister und vorhandene Dossiers | 5a193ed, datierte Befunde mit einsehbaren Fundstellen |
+
+## P04b · Verkehrsverbindungen im Atlas
+| Arbeitspaket | Zuständigkeit und Pfade | Abhängigkeit | Ergebnis |
+|---|---|---|---|
+| P04b-Quellen | A01 history · research/verkehrsbelege.md | Institutionelle Orts- und Verkehrsbelege | Fünf Korridore quellenkritisch eingeordnet |
+| P05b | A00 · data/history/corridors.json, src/data/, src/render/, src/ui/, index.html und src/app/ | P04b-Quellen, Atlasprojektion | Drei zuschaltbare Korridore, Unterscheidung nach Land und Flussraum, sichtbare Fundstellen |
+| P11b | A08 mapreview und A00 · QA und tests/ | Geprüfter Produktionsbuild | Datenvalidierung, unabhängiges Rendering-Review und Chromium-Prüfung |

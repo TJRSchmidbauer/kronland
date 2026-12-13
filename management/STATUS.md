@@ -10,3 +10,6 @@ Der Anwendungsstand f6513fc ergänzt moderne physische Orientierung aus Natural 
 
 ## Vertiefte Ortsdossiers
 Die fünf überarbeiteten Dossiers betreffen Erfurt, Meißen, München, Krems und Venedig. Der Atlas zeigt datierte Namens-, Rechts-, Wirtschafts- und Baubefunde mit aufklappbaren Fundstellen. Die Prüfung umfasst die Quellen, die Dossieranzeige und den Offline-Neustart. Die historische Gesamtfreigabe bleibt offen. [Quellenarbeit](../research/erfurt-und-meissen.md) · [Prüfprotokoll](../reports/qa/ortsbelege/README.md)
+
+## Verkehrsverbindungen
+Drei quellenbasierte Verbindungen sind als eigene Ebene zuschaltbar. Die Linien zeigen schematische Verkehrsräume. Bei Rhein und Brenner fehlen für die vorgesehenen Strecken noch ausreichende ortsbezogene Belege zum Stichtag. Das Netz bleibt in Arbeit. [Recherche](../research/verkehrsbelege.md) · [Prüfprotokoll](../reports/qa/verkehrswege/README.md)

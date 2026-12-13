@@ -32,3 +32,6 @@ Einzelübergaben protokollieren den Stand bei Abgabe. Spätere Korrekturen und T
 
 ## Vertiefte Ortsdossiers · Basis 260f8f4
 A01 dossiers lieferte auf map/evidence den Commit 26b7973, A01 history lieferte auf history/economy 0c62b97. Änderungen beschränkten sich auf getrennte Ortsdatensätze, Quellenregister und Recherchebelege. A08 audit_review prüfte die Referenzen gegen die Quellen. A08 mapreview prüfte die Dossieransicht. A00 integrierte die Daten und die Anzeige. [Nachweise](../reports/qa/ortsbelege/README.md)
+
+## Verkehrsverbindungen · Basis ff47d14
+A01 history lieferte auf history/routes die Recherche a746ae8, übernommen als 4fab92a. A00 integrierte die spezifizierten Verbindungen in Atlas, Bedienung und Tests. A08 mapreview prüfte die Kartendarstellung und die Quellenhinweise. [Recherche](../research/verkehrsbelege.md) · [Nachweise](../reports/qa/verkehrswege/README.md)
