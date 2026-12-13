@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "kronland-planning",
+      "title": "Historische Kartenplanung — Mitteleuropa 1250",
+      "location": "docs/HISTORICAL-RESEARCH.md",
+      "locator": "Provinzkandidaten (49), Ortsbezogene Warnungen, Quellenregister",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "interne Planung gelesen",
+      "rights": "Projektinterne Planungsunterlage. Projektlizenz offen."
+    },
+    {
+      "id": "draft-map-anchors",
+      "title": "Manuell gesetzte Kartenanker",
+      "location": "data/history/places-1250.json",
+      "locator": "position je Dossier",
+      "accessedOn": null,
+      "reviewStatus": "Ortspositionen geschätzt, ohne externen Koordinatenabgleich",
+      "rights": "Eigenständig gesetzte Näherungswerte. Keine Fremd-Geometrie übernommen. Projektlizenz offen."
+    },
+    {
+      "id": "unesco-regensburg",
+      "title": "Old town of Regensburg with Stadtamhof",
+      "location": "https://whc.unesco.org/en/list/1155/",
+      "locator": "Outstanding Universal Value, Brief synthesis und Kriterien",
+      "accessedOn": null,
+      "reviewStatus": "externer Recherchehinweis, Abruf gescheitert",
+      "rights": "Nutzungsbedingungen und Bildrechte offen. Nur Referenzlink erfasst."
+    },
+    {
+      "id": "regesta-imperii",
+      "title": "Regesta Imperii Online",
+      "location": "https://www.regesta-imperii.de/regesten/suche.html",
+      "locator": "Friedrich II., Regensburg, 1245. Regestnummer und Urkundenedition ermitteln.",
+      "accessedOn": null,
+      "reviewStatus": "externer Recherchehinweis",
+      "rights": "Nutzungsbedingungen der Datenbank bzw. Edition vor Übernahme prüfen. Nur Referenzlink erfasst."
+    },
+    {
+      "id": "historisches-lexikon-bayerns",
+      "title": "Historisches Lexikon Bayerns",
+      "location": "https://www.historisches-lexikon-bayerns.de/",
+      "locator": "Ortssuche und Artikel zu Reichsstädten, Wittelsbachern und Landesteilungen",
+      "accessedOn": null,
+      "reviewStatus": "externer Recherchehinweis",
+      "rights": "Lizenz je Beitrag und Medium prüfen. Nur Referenzlink erfasst."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  background: #d8c9a6;
+  color: #262925;
+  font-family: system-ui, sans-serif;
+}
+
+canvas {
+  display: block;
+}
