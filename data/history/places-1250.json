@@ -1257,10 +1257,22 @@
         "locator": "Textfundstelle bei „1184 kam es zum Erfurter“"
       },
       "validity": null,
-      "legalClaim": null,
+      "legalClaim": {
+        "value": "Der Mainzer Erzbischof blieb Grund- und Stadtherr, während Rat und Bürgerschaft kommunale Selbstverwaltung erlangten.",
+        "validity": "1141–1255 laut Stadtchronik",
+        "confidence": "belegt",
+        "sourceId": "ref-erfurt-stadtchronik",
+        "locator": "Abschnitt „1141 bis 1255“, erster Absatz"
+      },
       "effectiveControl": null,
       "overlordship": null,
-      "legalStatus": null,
+      "legalStatus": {
+        "value": "Die Verwaltung der Stadt ging laut Stadtchronik an einen autonomen Rat aus 14 Ratsherren über.",
+        "validity": "vor 1250",
+        "confidence": "belegt",
+        "sourceId": "ref-erfurt-stadtchronik",
+        "locator": "Abschnitt „Vor 1250“"
+      },
       "landmarks": [
         {
           "id": "kraemerbruecke",
@@ -1277,7 +1289,7 @@
       "researchQuestion": "Mainzer Rechte, Rat und frühe Handelsnachweise trennen. Universität und Brückenbauphasen datieren.",
       "researchEditor": "A01",
       "researchGaps": {
-        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "stichtag": "Mainzer Stadtherrschaft und Ratsverwaltung sind belegt. Gerichtsbarkeit, weitere Zuständigkeiten und ihr konkreter Vollzug am 1. Juli 1250 bleiben zu bestätigen.",
         "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
         "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
       }
@@ -1369,7 +1381,13 @@
         "locator": "Textfundstelle bei „gründete 1205 das Augustiner-Chorherrenstift“"
       },
       "validity": null,
-      "legalClaim": null,
+      "legalClaim": {
+        "value": "Heinrich III. der Erlauchte aus dem Haus Wettin war Markgraf von Meißen.",
+        "validity": "1221–1288; zunächst unter Vormundschaft",
+        "confidence": "belegt",
+        "sourceId": "ref-ndb-heinrich-erlauchte",
+        "locator": "Neue Deutsche Biographie, S. 373, Genealogie und Biographie; Allgemeine Deutsche Biographie, S. 544, Eingangssatz"
+      },
       "effectiveControl": null,
       "overlordship": null,
       "legalStatus": null,
@@ -1377,11 +1395,17 @@
         {
           "id": "dom",
           "name": "Gotischer Meißner Dom",
-          "constructionPeriod": "Baubeginn um 1250",
-          "confidence": "plausibel",
+          "constructionPeriod": "Baubeginn um 1250 nach Ortsüberblick, um 1260 nach Bauwerksartikel",
+          "confidence": "strittig",
           "sourceId": "wp-meissen",
           "locator": "Textfundstelle bei „Um 1250 wurde mit dem Bau des Doms begonnen“",
-          "reviewStatus": "Fortschritt am Stichtag offen; heutige Türme später."
+          "reviewStatus": "Ein gotischer Bauzustand für den 1. Juli 1250 ist unbelegt. Der romanische Vorgängerbau kommt als Architekturvorlage in Betracht; seine Gestalt am Stichtag bleibt offen.",
+          "additionalEvidence": [
+            {
+              "sourceId": "wp-meissner-dom",
+              "locator": "Abschnitte „Neubau der Kathedrale“ (Textanker „Um 1260“) und „Grabmal des Bischofs Benno“ (romanischer Vorgängerbau)"
+            }
+          ]
         }
       ],
       "economicProfiles": [],
@@ -1389,7 +1413,7 @@
       "researchQuestion": "Markgraf, Bischof und Burgberg nach Funktionen trennen. Heutige Albrechtsburg zeitlich abgrenzen.",
       "researchEditor": "A01",
       "researchGaps": {
-        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "stichtag": "Die markgräfliche Herrschaft auf territorialer Ebene ist belegt. Die lokalen Rechte des Bischofs, der Stadt und des Markgrafen am 1. Juli 1250 bleiben zu trennen.",
         "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
         "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
       }

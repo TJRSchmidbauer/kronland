@@ -612,6 +612,33 @@
       "accessedOn": "2026-12-13",
       "reviewStatus": "Institutionelle Darstellung eingesehen.",
       "rights": "Nur Referenz und Fakten in eigener Formulierung erfasst. Rechte an Originaltext und Medien separat prüfen."
+    },
+    {
+      "id": "ref-erfurt-stadtchronik",
+      "title": "Landeshauptstadt Erfurt: 1141–1251 | Der Rat drängt die erzbischöfliche Stadtherrschaft zurück",
+      "location": "https://www.erfurt.de/ef/de/erleben/entdecken/geschichte/chronik/111745.html",
+      "locator": "Abschnitte „1141 bis 1255“ und „Vor 1250“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Darstellung eingesehen und mit dem Ortsdossier abgeglichen.",
+      "rights": "Nur Referenz und Fakten in eigener Formulierung erfasst. Rechte an Originaltext und Medien separat prüfen."
+    },
+    {
+      "id": "ref-ndb-heinrich-erlauchte",
+      "title": "Herbert Helbig: Heinrich III. der Erlauchte, NDB 8 (1969), S. 373; Heinrich Theodor Flathe: Heinrich III., Markgraf von Meißen, ADB 11 (1880), S. 544–546",
+      "location": "https://www.deutsche-biographie.de/gnd118548220.html#ndbcontent",
+      "locator": "NDB, Genealogie und Biographie; ADB, Eingangssatz zur Regierungszeit",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Darstellung eingesehen und mit dem Ortsdossier abgeglichen.",
+      "rights": "NDB-Onlinebeitrag mit CC BY-NC-SA gekennzeichnet. Die ADB-Referenz bezeichnet den historischen Artikel. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-meissner-dom",
+      "title": "Deutschsprachige Wikipedia: Meißner Dom",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272918992",
+      "locator": "Textanker „Um 1260“ und Abschnitt „Grabmal des Bischofs Benno“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Darstellung eingesehen und mit dem Ortsdossier abgeglichen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
     }
   ]
 }
