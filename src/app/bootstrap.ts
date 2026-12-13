@@ -4,7 +4,7 @@ import 'pixi.js/unsafe-eval'
 export const canvasSettings = {
   preference: 'webgl',
   backgroundColor: '#d8c9a6',
-  antialias: true,
+  antialias: false,
 } as const
 
 export async function startApp(mount: HTMLElement): Promise<Application> {

@@ -21,6 +21,7 @@ export default defineConfig({
       },
       workbox: {
         clientsClaim: true,
+        maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         globPatterns: ["**/*.{js,css,html,png,webp,webmanifest}"],
         navigateFallback: "index.html",
       },

@@ -27,6 +27,8 @@ export async function offlineStatus() {
     "index.html",
     script.src,
     "terrain/donau.webp",
+    "terrain/atlas-summer.webp",
+    "terrain/atlas-autumn.webp",
     ...[
       "large",
       "medium",

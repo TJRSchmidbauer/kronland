@@ -76,7 +76,17 @@ def run():
         assert picker.locator("option[value]:not([value=''])").evaluate_all(
             "(options) => Object.fromEntries(options.map(option => [option.value, option.text]))"
         ) == places
-        shot("07-atlas-uebersicht")
+        mini = page.locator("#overview")
+        expect(mini).to_be_visible()
+        summer = shot("07-atlas-uebersicht", compare_map=True)
+        page.locator("#season").tap()
+        assert shot("10-atlas-herbst", compare_map=True) != summer
+        expect(mini).to_have_class("autumn")
+        page.locator("#season").tap()
+        bounds = mini.bounding_box()
+        page.touchscreen.tap(bounds["x"] + bounds["width"] * .8,
+                             bounds["y"] + bounds["height"] * .67)
+        assert page.evaluate("JSON.parse(localStorage['kronland.camera.v1']).x") > 1000
         for place_id, name in places.items():
             picker.select_option(place_id)
             expect(page.locator("aside")).to_be_visible()
@@ -131,6 +141,8 @@ def run():
         page.goto(URL)
         expect(page.locator("#atlas")).to_be_enabled()
         page.locator("#atlas").tap()
+        page.locator("#season").tap()
+        expect(page.locator("#overview")).to_have_class("autumn")
         page.locator("#place").select_option("regensburg")
         expect(page.locator("aside h2")).to_have_text("Regensburg")
         expect(page.locator("canvas")).to_be_visible()

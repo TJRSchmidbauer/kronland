@@ -147,13 +147,13 @@ select {
   border: 1px solid var(--gold);
   margin-left: 18px;
 }
-#app.season canvas {
+#app.season:not(.atlas) canvas {
   filter: sepia(0.26) hue-rotate(-24deg) saturate(1.28);
 }
 #app.night canvas {
   filter: brightness(0.65) saturate(0.68);
 }
-#app.season.night canvas {
+#app.season.night:not(.atlas) canvas {
   filter: sepia(0.26) hue-rotate(-24deg) brightness(0.65);
 }
 #app.night:after {
@@ -192,4 +192,34 @@ details {
 summary {
   cursor: pointer;
   line-height: 44px;
+}
+#overview {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: calc(80px + env(safe-area-inset-bottom));
+  width: clamp(128px, 14vw, 208px);
+  aspect-ratio: 1.5;
+  border: 3px double #c0a16b;
+  padding: 0;
+  background: #d8c9a6 url(/terrain/atlas-summer.webp) center/cover;
+  box-shadow: 0 2px 9px #24170488;
+}
+#overview.autumn {
+  background-image: url(/terrain/atlas-autumn.webp);
+}
+#overview i,
+#overview b {
+  position: absolute;
+  pointer-events: none;
+}
+#overview i {
+  box-sizing: border-box;
+  outline: 1px solid #40271e;
+  border: 2px solid #fff3c9;
+}
+#overview b {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #542e28;
 }

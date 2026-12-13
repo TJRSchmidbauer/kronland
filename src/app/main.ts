@@ -1,3 +1,4 @@
+import { overview } from "../ui/overview";
 import sources from "../../data/history/sources.json";
 import { atlas } from "../render/atlas";
 import { sites } from "../data/atlas";
@@ -23,6 +24,8 @@ async function start() {
   ))
     picker.add(new Option(place.name, place.id));
   const inAtlas = () => sheet.layer.visible;
+  const mini = document.querySelector<HTMLButtonElement>("#overview")!;
+  const locator = overview(mini);
   function layout() {
     if (inAtlas()) sheet.layout();
     invalidate();
@@ -30,7 +33,7 @@ async function start() {
   let paused = false,
     seconds = 0;
   function invalidate() {
-    if (paused) app.render();
+    if (paused || inAtlas()) app.render();
   }
   const panel = get("aside");
   function select(x: number, y: number, index = sheet.hit(x, y)) {
@@ -38,6 +41,8 @@ async function start() {
     picker.value = town?.id ?? "";
     invalidate();
     panel.hidden = !town;
+    mini.hidden = !inAtlas() || !!town;
+    panel.scrollTop = 0;
     if (!town) return;
     if (inAtlas() && map.layer.scale.x < 1.6)
       view.zoom(1.75 / map.layer.scale.x);
@@ -78,10 +83,16 @@ async function start() {
         layer.position.set(x, y);
         layer.scale.set(scale);
       }
+      if (inAtlas()) locator.update(x, y, scale);
       layout();
     },
     select,
   );
+  locator.bind((x, y) => {
+    select(-1, -1);
+    if (sheet.layer.scale.x < 1.6) view.zoom(1.75 / sheet.layer.scale.x);
+    view.center(x, y);
+  });
   get("aside button").onclick = () => select(-1, -1);
   picker.onchange = () =>
     select(
@@ -99,7 +110,10 @@ async function start() {
     get("header span").textContent = inAtlas()
       ? "Mitteleuropa · 1250"
       : "Donaugebiet · 1250";
-    picker.hidden = !inAtlas();
+    picker.hidden = mini.hidden = !inAtlas();
+    mount.classList.toggle("atlas", inAtlas());
+    if (inAtlas()) app.stop();
+    else if (!paused) app.start();
     view.zoom(0.25);
     layout();
   };
@@ -109,6 +123,10 @@ async function start() {
       const active = mount.classList.toggle(id);
       button.setAttribute("aria-pressed", String(active));
       if (id === "night") map.lights.visible = active;
+      if (id === "season") {
+        sheet.autumn(active);
+        mini.classList.toggle("autumn", active);
+      }
       invalidate();
     };
   }
@@ -123,7 +141,7 @@ async function start() {
   };
   function pause(value: boolean) {
     paused = value;
-    if (value) app.stop();
+    if (value || inAtlas()) app.stop();
     else app.start();
     get("#pause").textContent = value ? "Weiter" : "Pause";
   }

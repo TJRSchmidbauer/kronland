@@ -33,3 +33,23 @@ test("rejects duplicate and nonfinite positions", () => {
   expect(() => cells([sites[0]!, sites[0]!])).toThrow();
   expect(() => cells([{ x: 1, y: NaN }])).toThrow();
 });
+
+test("physical geography fits the same projection as the settlement anchors", async () => {
+  const { default: physical } = await import("../../src/data/physical.json");
+  const { project } = await import("../../src/data/atlas");
+  for (const [layer, features] of Object.entries(physical)) {
+    const line = layer === "rivers";
+    expect(features.length).toBeGreaterThan(0);
+    for (const feature of features) {
+      expect(feature.length).toBeGreaterThanOrEqual(line ? 2 : 4);
+      if (!line) expect(feature.at(-1)).toEqual(feature[0]);
+      for (const [longitude, latitude] of feature) {
+        const { x, y } = project(longitude!, latitude!);
+        expect(x).toBeGreaterThanOrEqual(0);
+        expect(x).toBeLessThanOrEqual(1536);
+        expect(y).toBeGreaterThanOrEqual(0);
+        expect(y).toBeLessThanOrEqual(1024);
+      }
+    }
+  }
+});
