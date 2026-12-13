@@ -1,4 +1,4 @@
-# Projektstatus
-Stand: Einrichtung der Agentenorganisation. GDD 1.0, Entscheidungen, historische Vorplanung, Grafikhandbuch, technische Spezifikation und Plan 0.1 liegen vor.
-Keine Anwendung, keine fertigen Grafikassets, kein historisch freigegebener vollständiger Datensatz, keine ausgeführten Browser-/iPad-Tests. Kein Entwicklungsagent gestartet.
-Nächster Schritt: Codex Lead startet Welle 1 (P01/P02/P03), prüft tatsächliche Toolverfügbarkeit und Basiscommit. Status nach jedem Paket mit Datum, Branch, SHA, Testnachweisen und Blockern aktualisieren.
+# Projektstatus · 13.12.2026
+[M01](../reports/M01.md) ist ein interner Grafiktest auf dev/kupfer, Softwarestand b221ef3. Drei auswählbare Orte, 49 Forschungsentwürfe. Der integrierte Produktionsbuild läuft in Desktop-Chromium. Keine historische oder technische Freigabe für 0.1. Main bleibt bei e8bb7f8.
+
+Priorität haben Bildzeitprofil auf realem iPad, Stilvergleich und Quellenarbeit vor der geografischen Ausweitung. [Paketstatus](TASKS.md) · [Risiken](KNOWN-ISSUES.md) · [Übergaben](HANDOFF.md)
