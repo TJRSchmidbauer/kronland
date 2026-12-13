@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "provenance": "Original Kronland illustrations. No imported artwork.",
+  "source": "art/render_sprites.py",
+  "rights": "Project licensing pending owner decision.",
+  "period": "Central Europe circa 1250, generic stylistic studies",
+  "detailLevel": "regional",
+  "light": "upper left",
+  "assets": [
+    {
+      "id": "small",
+      "url": "./assets/small.png",
+      "logicalBounds": [
+        0,
+        0,
+        420,
+        257
+      ],
+      "alphaBounds": [
+        4,
+        4,
+        416,
+        253
+      ],
+      "groundPivotPixels": [
+        199.24,
+        151.37
+      ],
+      "sha256": "d78e657dfdd2a8e6c2edf58cbbb62de23014e1c5c303a406041914a5a86b803a"
+    },
+    {
+      "id": "medium",
+      "url": "./assets/medium.png",
+      "logicalBounds": [
+        0,
+        0,
+        510,
+        303
+      ],
+      "alphaBounds": [
+        4,
+        4,
+        506,
+        299
+      ],
+      "groundPivotPixels": [
+        244.73,
+        177.42
+      ],
+      "sha256": "45dfb5ffd0c14a466ae9a6d83156d2b0deedc2a8956a5b26ad585472780a125c"
+    },
+    {
+      "id": "large",
+      "url": "./assets/large.png",
+      "logicalBounds": [
+        0,
+        0,
+        600,
+        344
+      ],
+      "alphaBounds": [
+        4,
+        4,
+        596,
+        340
+      ],
+      "groundPivotPixels": [
+        290.67,
+        199.47
+      ],
+      "sha256": "1f4d149aace33cf230f03143e38feac14a5de269cef1697250e084655b877aad"
+    },
+    {
+      "id": "castle",
+      "url": "./assets/castle.png",
+      "logicalBounds": [
+        0,
+        0,
+        420,
+        266
+      ],
+      "alphaBounds": [
+        4,
+        4,
+        416,
+        262
+      ],
+      "groundPivotPixels": [
+        200.39,
+        161.71
+      ],
+      "sha256": "6a1b2438d737b4a15f96080277785bdaa723e4a8dd873abc09aa97cb9bdce719"
+    },
+    {
+      "id": "village",
+      "url": "./assets/village.png",
+      "logicalBounds": [
+        0,
+        0,
+        320,
+        151
+      ],
+      "alphaBounds": [
+        4,
+        4,
+        316,
+        147
+      ],
+      "groundPivotPixels": [
+        151.6,
+        69.03
+      ],
+      "sha256": "1bc0f02bdc38b2ef3cf1c0582606846c5e0a314f59acc3324ad9dbe70bbac794"
+    },
+    {
+      "id": "army",
+      "url": "./assets/army.png",
+      "logicalBounds": [
+        0,
+        0,
+        270,
+        176
+      ],
+      "alphaBounds": [
+        4,
+        4,
+        266,
+        172
+      ],
+      "groundPivotPixels": [
+        128.0,
+        116.88
+      ],
+      "sha256": "60610465507ac9424f3908e1272839c8ba29e2994a5b340b89c0b4417d98199c"
+    }
+  ]
+}
