@@ -94,6 +94,14 @@ def run():
             expect(page.locator("aside")).to_contain_text("ENTWURF")
             expect(page.locator("aside")).to_contain_text("Herrschaft am Stichtag offen")
             expect(page.locator("aside p").last).not_to_be_empty()
+        for place_id, label, date in [
+            ("erfurt", "autonomen Rat aus 14 Ratsherren", "vor 1250"),
+            ("meissen", "Heinrich III. der Erlauchte", "1221–1288"),
+            ("muenchen", "Markt- und Handelsplatz", "1158"),
+        ]:
+            picker.select_option(place_id)
+            finding = page.locator("#history-evidence summary").filter(has_text=label)
+            expect(finding).to_contain_text(date)
         picker.select_option("regensburg")
         evidence = page.locator("#evidence")
         expect(evidence).to_contain_text("Mittelalterliche Siedlung am Südufer der Donau")
