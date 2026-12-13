@@ -1,3 +1,5 @@
+import { atlas } from "../render/atlas";
+import { sites } from "../data/atlas";
 import { offlineStatus } from "../persistence/offline";
 import { startApp } from "./bootstrap";
 import { camera } from "../input/camera";
@@ -10,22 +12,44 @@ const mount = get("#app");
 async function start() {
   const app = await startApp(mount);
   const map = await world();
-  app.stage.addChild(map.layer);
+  const sheet = await atlas();
+  sheet.layer.visible = false;
+  app.stage.addChild(map.layer, sheet.layer);
+  const picker = document.querySelector<HTMLSelectElement>("#place")!;
+  picker.add(new Option("Ort auswählen", ""));
+  for (const { place } of [...sites].sort((a, b) =>
+    a.place.name.localeCompare(b.place.name, "de"),
+  ))
+    picker.add(new Option(place.name, place.id));
+  const inAtlas = () => sheet.layer.visible;
+  function layout() {
+    if (inAtlas()) sheet.layout();
+    invalidate();
+  }
   let paused = false,
     seconds = 0;
   function invalidate() {
     if (paused) app.render();
   }
   const panel = get("aside");
-  function select(x: number, y: number) {
-    const town = map.select(x, y);
+  function select(x: number, y: number, index = sheet.hit(x, y)) {
+    const town = inAtlas() ? sheet.select(index) : map.select(x, y);
+    picker.value = town?.id ?? "";
     invalidate();
     panel.hidden = !town;
     if (!town) return;
-    const target = map.positionOf(town.id);
-    const bottom = map.layer.y + (target.y + target.width * 0.34 + 35) * map.layer.scale.y;
-    if (bottom > window.innerHeight - 80)
-      view.center(target.x + window.innerWidth * 0.13 / map.layer.scale.x, target.y);
+    if (inAtlas() && map.layer.scale.x < 1.6)
+      view.zoom(1.75 / map.layer.scale.x);
+    const target = inAtlas()
+      ? { ...sites[index]!, width: 35 }
+      : map.positionOf(town.id);
+    const bottom =
+      map.layer.y + (target.y + target.width * 0.34 + 35) * map.layer.scale.y;
+    if (inAtlas() || bottom > window.innerHeight - 80)
+      view.center(
+        target.x + (window.innerWidth * 0.13) / map.layer.scale.x,
+        target.y,
+      );
     get("h2").textContent = town.name;
     get("aside p").textContent =
       town.region + " · Lage und Stadtbild schematisch. Herrschaft ungeprüft.";
@@ -34,17 +58,48 @@ async function start() {
   const view = camera(
     app.canvas,
     (x, y, scale) => {
-      map.layer.position.set(x, y);
-      map.layer.scale.set(scale);
-      invalidate();
+      for (const layer of [sheet.layer, map.layer]) {
+        layer.position.set(x, y);
+        layer.scale.set(scale);
+      }
+      layout();
     },
     select,
   );
   get("aside button").onclick = () => select(-1, -1);
+  picker.onchange = () =>
+    select(
+      -1,
+      -1,
+      sites.findIndex((s) => s.place.id === picker.value),
+    );
+  get("#atlas").onclick = () => {
+    select(-1, -1);
+    sheet.layer.visible = !inAtlas();
+    map.layer.visible = !inAtlas();
+    get("#atlas").textContent = inAtlas()
+      ? "Zum Donaugebiet"
+      : "Atlas · 49 Orte";
+    get("header span").textContent = inAtlas()
+      ? "Mitteleuropa · 1250"
+      : "Donaugebiet · 1250";
+    picker.hidden = !inAtlas();
+    view.zoom(0.25);
+    layout();
+  };
+  for (const id of ["season", "night"]) {
+    const button = get("#" + id);
+    button.onclick = () => {
+      const active = mount.classList.toggle(id);
+      button.setAttribute("aria-pressed", String(active));
+      if (id === "night") map.lights.visible = active;
+      invalidate();
+    };
+  }
   get("#plus").onclick = () => view.zoom(1.35);
   get("#minus").onclick = () => view.zoom(1 / 1.35);
   get("#mode").onclick = () => {
-    map.politics.visible = !map.politics.visible;
+    sheet.politics.visible = map.politics.visible = !map.politics.visible;
     invalidate();
     get("#mode").textContent = map.politics.visible
       ? "Testgebiete · zur Landschaft"
@@ -56,6 +111,15 @@ async function start() {
     else app.start();
     get("#pause").textContent = value ? "Weiter" : "Pause";
   }
+  get("#restart").onclick = () => location.reload();
+  app.canvas.addEventListener("webglcontextlost", () => {
+    pause(true);
+    get("#lost").hidden = false;
+  });
+  app.canvas.addEventListener("webglcontextrestored", () => {
+    get("#lost").hidden = true;
+    requestAnimationFrame(invalidate);
+  });
   get("#pause").onclick = () => pause(!paused);
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) pause(true);
@@ -84,7 +148,7 @@ async function start() {
     }
   };
   app.ticker.add((t) => {
-    if (paused) return;
+    if (paused || inAtlas()) return;
     seconds += t.deltaMS / 1000;
     map.animate(seconds, reduced);
     invalidate();

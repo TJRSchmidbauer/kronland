@@ -19,7 +19,7 @@ export async function offlineStatus() {
     "index.html",
     script.src,
     "terrain/donau.webp",
-    ...["large", "medium", "small", "castle", "army", "village"].map(
+    ...["large", "medium", "small", "castle", "army", "village", "forest", "mountain"].map(
       (id) => "assets/" + id + ".png",
     ),
     ...Array.from(document.styleSheets, (s) => s.href).filter(

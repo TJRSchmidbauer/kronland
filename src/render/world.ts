@@ -74,10 +74,21 @@ export async function world() {
     smoke
       .circle(763 + i * 2, 654 - i * 6, 4 + i)
       .fill({ color: 0xeee7d7, alpha: 0.28 });
+  const lights = layer.addChild(new Graphics());
+  lights.visible = false;
+  for (const town of towns) {
+    for (let i = 0; i < 9; i++) {
+      const x = town.x + (i - 4) * town.width * 0.062;
+      const y = town.y + Math.cos(i * 2.7) * town.width * 0.055;
+      lights.circle(x, y, 5).fill({ color: 0xffae38, alpha: 0.35 });
+      lights.rect(x - 1, y - 2, 2, 4).fill(0xfff8b3);
+    }
+  }
   return {
+    lights,
     layer,
     politics,
-    positionOf: (id: string) => towns.find(town => town.id === id)!,
+    positionOf: (id: string) => towns.find((town) => town.id === id)!,
     select(x: number, y: number) {
       glow.clear();
       const t = towns.find(

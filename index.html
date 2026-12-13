@@ -21,6 +21,15 @@
       ><small>Testkarte · historisch ungeprüft</small
       ><button disabled id="pause">Pause</button>
     </header>
+    <section aria-label="Kartenblatt und Licht">
+      <button disabled id="atlas">Atlas · 49 Orte</button>
+      <select id="place" aria-label="Ort auswählen" hidden></select>
+      <button disabled id="season" aria-pressed="false">Herbst</button>
+      <button disabled id="night" aria-pressed="false">Nacht</button>
+    </section>
+    <div id="lost" hidden role="alert">
+      Grafik unterbrochen. <button id="restart">Karte neu laden</button>
+    </div>
     <nav>
       <button disabled id="minus" aria-label="Verkleinern">−</button
       ><button disabled id="plus" aria-label="Vergrößern">+</button>
