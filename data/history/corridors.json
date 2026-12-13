@@ -1,0 +1,69 @@
+[
+  {
+    "id": "donau-transit",
+    "name": "Bayern–Wien–Ungarn",
+    "kind": "wasser",
+    "anchors": [
+      "regensburg",
+      [12.73, 48.87],
+      "passau",
+      [14.03, 48.48],
+      "linz",
+      [15.22, 48.23],
+      "krems",
+      "wien",
+      [17.12, 48.14],
+      [18.26, 47.76],
+      "buda"
+    ],
+    "claim": "Das Wiener Stapelrecht belegt Warenverkehr über Wien. Die städtische Darstellung nennt Bayern und Ungarn als Beispiel für den Transit.",
+    "period": "Wiener Stadtrecht von 1221 · bestätigt 1244",
+    "source": "Wien Geschichte Wiki · Stapelrecht",
+    "url": "https://www.geschichtewiki.wien.gv.at/index.php?title=Stapelrecht&oldid=1127712",
+    "locator": "Einleitung und Abschnitt „Geschichte“",
+    "limit": "Die Linie ordnet den Transit dem Donauraum zu. Transportmittel und einzelne Etappen über Regensburg, Passau, Linz, Krems oder Buda bleiben offen.",
+    "accessedOn": "2026-12-13",
+    "rights": "Nur Fundstelle und eigene Zusammenfassung. Rechte an Originaltext und Medien gesondert prüfen."
+  },
+  {
+    "id": "goldener-steig",
+    "name": "Goldener Steig",
+    "kind": "land",
+    "anchors": [
+      "passau",
+      [13.54, 48.74],
+      [13.62, 48.93],
+      [13.77, 49.0],
+      [14.0, 49.03]
+    ],
+    "claim": "Der ältere Zweig verband Passau mit Alt-Prachatitz und wurde für den Salzhandel genutzt.",
+    "period": "Mautrechte am Weg nach Böhmen seit 1010; Prachatitzer Zweig im späten 11. Jahrhundert belegt",
+    "source": "Historisches Lexikon Bayerns · Goldener Steig",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Goldener_Steig",
+    "locator": "Abschnitte „Frühzeit der Straße und herrschaftliche Politik“ und „Verlauf“",
+    "limit": "„Goldener Steig“ ist eine spätere Bezeichnung. Die Linie zeigt den ungefähren Korridor über den Böhmerwald. Der historische Weg im Gelände und spätere Zweige sind hier nicht rekonstruiert.",
+    "accessedOn": "2026-12-13",
+    "rights": "Nur Fundstelle und eigene Zusammenfassung. Rechte an Originaltext und Medien gesondert prüfen."
+  },
+  {
+    "id": "regensburg-boehmen",
+    "name": "Regensburg–Böhmen",
+    "kind": "land",
+    "anchors": [
+      "regensburg",
+      [12.38, 49.17],
+      [12.67, 49.36],
+      [13.16, 49.61],
+      [13.61, 49.88],
+      "prag"
+    ],
+    "claim": "Regensburg war in den Fernhandel mit Böhmen eingebunden.",
+    "period": "Mittelalter · Handelsentwicklung vom 11. bis 14. Jahrhundert",
+    "source": "UNESCO World Heritage Centre · Old town of Regensburg with Stadtamhof",
+    "url": "https://whc.unesco.org/en/list/1155/",
+    "locator": "Outstanding Universal Value · Kriterien (ii) und (iv)",
+    "limit": "Prag steht als Kartenanker für Böhmen. Die Quelle belegt keine direkte Straße zwischen den beiden Städten oder die dargestellten Zwischenpunkte.",
+    "accessedOn": "2026-12-13",
+    "rights": "Nur Fundstelle und eigene Zusammenfassung. Rechte an Originaltext und Medien gesondert prüfen."
+  }
+]

@@ -49,7 +49,7 @@ def run():
         def shot(name, compare_map=False):
             page.screenshot(path=OUTPUT / f"{name}.jpg", type="jpeg", quality=86)
             if compare_map:
-                map_area = page.screenshot(clip={"x": 275, "y": 220, "width": 500, "height": 400})
+                map_area = page.screenshot(clip={"x": 335, "y": 220, "width": 500, "height": 400})
                 return hashlib.sha256(map_area).hexdigest()
 
         appearances = {shot("01-sommer-tag-uebersicht", compare_map=True)}
@@ -79,6 +79,21 @@ def run():
         mini = page.locator("#overview")
         expect(mini).to_be_visible()
         summer = shot("07-atlas-uebersicht", compare_map=True)
+        ways = page.locator("#corridors")
+        info = page.locator("#corridor-panel")
+        corridor_picker = page.locator("#corridor-picker")
+        expect(info).to_be_hidden()
+        ways.tap()
+        expect(ways).to_have_attribute("aria-expanded", "true")
+        expect(info).to_contain_text("Linien schematisch")
+        assert corridor_picker.locator("option").count() >= 4
+        assert shot("11-verkehrsverbindungen", compare_map=True) != summer
+        corridor_picker.select_option("goldener-steig")
+        expect(info).to_contain_text("Lexikon Bayerns")
+        expect(info).to_contain_text("1010")
+        shot("12-goldener-steig")
+        ways.tap()
+        expect(info).to_be_hidden()
         page.locator("#season").tap()
         assert shot("10-atlas-herbst", compare_map=True) != summer
         expect(mini).to_have_class("autumn")
@@ -126,6 +141,8 @@ def run():
         expect(page.locator("aside")).to_be_hidden()
         page.locator("#atlas").tap()
         expect(picker).to_be_hidden()
+        expect(ways).to_be_hidden()
+        expect(info).to_be_hidden()
         print("Atlas: 49/49 Dossiers, Forschungsfrage und sichtbarer Entwurfsstatus", flush=True)
 
         def lose_context():
@@ -157,6 +174,9 @@ def run():
         page.locator("#atlas").tap()
         page.locator("#season").tap()
         expect(page.locator("#overview")).to_have_class("autumn")
+        page.locator("#corridors").tap()
+        page.locator("#corridor-picker").select_option("donau-transit")
+        expect(page.locator("#corridor-panel")).to_contain_text("Wiener Stadtrecht von 1221")
         page.locator("#place").select_option("regensburg")
         expect(page.locator("aside h2")).to_have_text("Regensburg")
         expect(page.locator("canvas")).to_be_visible()

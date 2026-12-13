@@ -24,9 +24,29 @@
     <section aria-label="Kartenblatt und Licht">
       <button disabled id="atlas">Atlas · 49 Orte</button>
       <select id="place" aria-label="Ort auswählen" hidden></select>
+      <button
+        disabled
+        hidden
+        id="corridors"
+        aria-controls="corridor-panel"
+        aria-expanded="false"
+      >
+        Wege
+      </button>
       <button disabled id="season" aria-pressed="false">Herbst</button>
       <button disabled id="night" aria-pressed="false">Nacht</button>
     </section>
+    <div id="corridor-panel" class="map-panel" hidden>
+      <label for="corridor-picker">Verkehrsverbindungen</label>
+      <select id="corridor-picker"></select>
+      <p class="route-key">
+        <span class="route-land">Landkorridor</span
+        ><span class="route-water">Flussraum</span>
+      </p>
+      <p>Linien schematisch · Verlauf um 1250 offen</p>
+      <p data-corridor-note></p>
+      <ul data-corridor-source></ul>
+    </div>
     <div id="lost" hidden role="alert">
       Grafik unterbrochen. <button id="restart">Karte neu laden</button>
     </div>

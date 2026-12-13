@@ -1,3 +1,4 @@
+import { corridorControls } from "../ui/corridors";
 import { overview } from "../ui/overview";
 import { showDossier } from "../ui/dossier";
 import { atlas } from "../render/atlas";
@@ -36,6 +37,16 @@ async function start() {
     if (paused || inAtlas()) app.render();
   }
   const panel = get("aside");
+  const routeButton = document.querySelector<HTMLButtonElement>("#corridors")!;
+  const routes = corridorControls(
+    get("#corridor-panel"),
+    routeButton,
+    (visible, id) => {
+      sheet.routes.layer.visible = visible;
+      sheet.routes.emphasize(id);
+      invalidate();
+    },
+  );
   function select(x: number, y: number, index = sheet.hit(x, y)) {
     const town = inAtlas() ? sheet.select(index) : map.select(x, y);
     picker.value = town?.id ?? "";
@@ -97,7 +108,8 @@ async function start() {
     get("header span").textContent = inAtlas()
       ? "Mitteleuropa · 1250"
       : "Donaugebiet · 1250";
-    picker.hidden = mini.hidden = !inAtlas();
+    picker.hidden = mini.hidden = routeButton.hidden = !inAtlas();
+    if (!inAtlas()) routes.close();
     mount.classList.toggle("atlas", inAtlas());
     if (inAtlas()) app.stop();
     else if (!paused) app.start();

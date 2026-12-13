@@ -7,6 +7,7 @@ import {
   type Texture,
 } from "pixi.js";
 import { sites, cells } from "../data/atlas";
+import { corridorLayer } from "./corridors";
 
 export async function atlas() {
   const layer = new Container();
@@ -34,6 +35,8 @@ export async function atlas() {
       .stroke({ width: 1, color: 0x544b3b, alpha: 0.6 });
   });
   politics.visible = false;
+  const routes = corridorLayer();
+  layer.addChild(routes.layer);
   const marker = layer.addChild(new Graphics());
   let selected = -1;
   const symbols = sites.map(({ x, y, place }) => {
@@ -135,6 +138,7 @@ export async function atlas() {
   return {
     layer,
     politics,
+    routes,
     select,
     layout,
     hit,
