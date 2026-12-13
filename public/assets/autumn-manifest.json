@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "season": "autumn",
+  "detailLevel": "regional",
+  "period": "Central Europe circa 1250, generic stylistic studies",
+  "light": "upper left",
+  "anchor": "texture center",
+  "provenance": "Original Kronland engravings drawn with primitives adapted from art/k004/plates.py.",
+  "rights": "Project licensing pending owner decision.",
+  "assets": [
+    {
+      "id": "forest-autumn",
+      "variantOf": "forest",
+      "url": "./assets/forest-autumn.png",
+      "source": "art/autumn/plates.py",
+      "baseSha256": "2a1f90d18e596b32fc4bbb5f99b6e69ded308956ba366e231485c47071787728",
+      "logicalBounds": [
+        0,
+        0,
+        480,
+        258
+      ],
+      "alphaBounds": [
+        6,
+        6,
+        474,
+        252
+      ],
+      "anchorPixels": [
+        240.0,
+        129.0
+      ],
+      "sha256": "be7c3e8551f9de067f669bebed316ba81f1e6a2bfea46919a87e8660f29aa793"
+    },
+    {
+      "id": "terrain-autumn",
+      "variantOf": "terrain",
+      "url": "./assets/terrain-autumn.png",
+      "source": "art/autumn/plates.py",
+      "baseSha256": "33a6ba6a9735c5083fcaa7348cfa9677711511f0e9545e28b46ca268a2e47f56",
+      "logicalBounds": [
+        0,
+        0,
+        480,
+        228
+      ],
+      "alphaBounds": [
+        6,
+        6,
+        474,
+        222
+      ],
+      "anchorPixels": [
+        240.0,
+        114.0
+      ],
+      "sha256": "ac22854803a0fe7612db2f4bf287cd1233e76c3fa67942977d6074f4506c5f6d"
+    }
+  ]
+}

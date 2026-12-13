@@ -1,0 +1,11 @@
+{
+  "publisher": "Natural Earth",
+  "product": "Shaded Relief (SR_50M)",
+  "scale": "1:50,000,000",
+  "version": "2.0.0",
+  "license": "Public domain",
+  "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "archive": "https://naturalearth.s3.amazonaws.com/50m_raster/SR_50M.zip",
+  "sha256": "ff810f5f2747463fd8ffa612b23e5f5e5d593a345218976872b6749610976ab7",
+  "vectors": "../geodata/sources.json"
+}
