@@ -1,5 +1,5 @@
 import { overview } from "../ui/overview";
-import sources from "../../data/history/sources.json";
+import { showDossier } from "../ui/dossier";
 import { atlas } from "../render/atlas";
 import { sites } from "../data/atlas";
 import { offlineStatus } from "../persistence/offline";
@@ -58,22 +58,9 @@ async function start() {
       );
     get("h2").textContent = town.name;
     get("aside p").textContent =
-      town.region + " · Lage und Stadtbild schematisch. Herrschaft ungeprüft.";
-    const claim = town.existence;
-    const source = sources.sources.find((s) => s.id === claim.sourceId)!;
-    const citation = document.createElement("details");
-    const summary = document.createElement("summary");
-    summary.textContent = "Ortsbeleg · " + claim.confidence;
-    citation.append(
-      summary,
-      document.createTextNode(
-        source.title + " · " + claim.locator + " · " + claim.validity,
-      ),
-    );
-    get("#evidence").replaceChildren(
-      document.createTextNode(claim.value),
-      citation,
-    );
+      town.region +
+      " · Lage und Stadtbild schematisch. Herrschaft am Stichtag offen.";
+    showDossier(get("#evidence"), get("#history-evidence"), town);
     get("aside p:last-child").textContent = town.researchQuestion;
   }
   const view = camera(

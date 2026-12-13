@@ -223,3 +223,26 @@ summary {
   border-radius: 50%;
   background: #542e28;
 }
+
+#history-evidence {
+  margin-bottom: 16px;
+}
+#history-evidence details {
+  border-bottom: 1px solid #c0a16b44;
+  padding: 0 0 6px;
+}
+#history-evidence summary {
+  line-height: 1.35;
+  min-height: 44px;
+  padding: 9px 0;
+  box-sizing: border-box;
+}
+.finding-meta {
+  margin: 6px 0;
+  color: #ddd2ba;
+}
+.finding-date {
+  display: block;
+  margin-top: 4px;
+  color: #ddd2ba;
+}
