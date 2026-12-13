@@ -1,0 +1,2925 @@
+{
+  "schemaVersion": 1,
+  "historicallyReleased": false,
+  "coordinateReferenceSystem": "EPSG:4326",
+  "places": [
+    {
+      "id": "muenchen",
+      "name": "München",
+      "region": "Altbayern",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 11.575,
+        "latitude": 48.137,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Munichen",
+        "validity": "1158",
+        "confidence": "plausibel",
+        "sourceId": "wp-muenchen",
+        "locator": "Textfundstelle bei „Schied“"
+      },
+      "existence": {
+        "value": "Münchner Markt und Isarübergang sind im Augsburger Schied fassbar.",
+        "validity": "1158",
+        "confidence": "plausibel",
+        "sourceId": "wp-muenchen",
+        "locator": "Textfundstelle bei „apud Munichen“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": {
+        "value": "München kam 1240 in wittelsbachischen Besitz; weiterbestehende Einzelrechte prüfen.",
+        "validity": "ab 1240",
+        "confidence": "plausibel",
+        "sourceId": "wp-muenchen",
+        "locator": "Textfundstelle bei „1240 kam auch München“"
+      },
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Markt-, Münz- und Zollrechte am Isarübergang sind Gegenstand des Augsburger Schieds; die Freisinger Beteiligung bleibt gesondert zu prüfen.",
+        "validity": "1158",
+        "confidence": "plausibel",
+        "sourceId": "wp-muenchen",
+        "locator": "Textfundstelle bei „forum apud Munichen“"
+      },
+      "landmarks": [
+        {
+          "id": "frauenkirche",
+          "name": "Spätgotische Frauenkirche",
+          "constructionPeriod": "ab 1468",
+          "confidence": "plausibel",
+          "sourceId": "wp-muenchen",
+          "locator": "Textfundstelle bei „Im Jahre 1468 wurde der Grundstein“",
+          "reviewStatus": "Für 1250 ausgeschlossen."
+        }
+      ],
+      "economicProfiles": [
+        {
+          "value": "Markt- und Handelsplatz vor dem Ausbau zur herzoglichen Residenz",
+          "validity": "1158 als Marktort in der städtischen Chronik eingeordnet. Ausbau zum herzoglichen Amtssitz ab 1255.",
+          "confidence": "belegt",
+          "sourceId": "stadt-muenchen-stadtgeschichte",
+          "locator": "München im Mittelalter, Einleitung und Jahreseintrag 1255",
+          "reviewStatus": "Städtische Überblicksdarstellung. Waren, Marktumfang und konkrete Rechte am Stichtag bleiben offen."
+        }
+      ],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Markt, Isarübergang und Zuständigkeit nach dem Augsburger Schied prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "landshut",
+      "name": "Landshut",
+      "region": "Altbayern",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 12.151,
+        "latitude": 48.536,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Lantshvt",
+        "validity": "1204",
+        "confidence": "plausibel",
+        "sourceId": "wp-landshut",
+        "locator": "Textfundstelle bei „Lantshvt“"
+      },
+      "existence": {
+        "value": "Beginn der Stadt- und Burganlage unter Ludwig dem Kelheimer.",
+        "validity": "1204",
+        "confidence": "plausibel",
+        "sourceId": "wp-landshut",
+        "locator": "Textfundstelle bei „castrum et oppidum“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Wittelsbachische Gründung durch Herzog Ludwig den Kelheimer.",
+        "validity": "1204",
+        "confidence": "plausibel",
+        "sourceId": "wp-landshut",
+        "locator": "Textfundstelle bei „castrum et oppidum“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "trausnitz",
+          "name": "Herzogliche Burg auf dem Hofberg (heute Trausnitz)",
+          "constructionPeriod": "Beginn 1204",
+          "confidence": "plausibel",
+          "sourceId": "wp-landshut",
+          "locator": "Textfundstelle bei „Burg Trausnitz“",
+          "reviewStatus": "Bauphase und Silhouette 1250 offen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Wittelsbachische Gründung, Bauphasen der Burg und Verhältnis von Stadt und herzoglichem Sitz prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "straubing",
+      "name": "Straubing",
+      "region": "Altbayern",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 12.57,
+        "latitude": 48.881,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "Herzogliche Neustadt westlich des älteren Siedlungskerns gegründet.",
+        "validity": "1218",
+        "confidence": "plausibel",
+        "sourceId": "wp-straubing",
+        "locator": "Textfundstelle bei „Gründung der Straubinger Neustadt“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Wittelsbachische Neustadt; Grundherrschaft des Augsburger Domkapitels in der Altstadt getrennt behandeln.",
+        "validity": "1218",
+        "confidence": "plausibel",
+        "sourceId": "wp-straubing",
+        "locator": "Textfundstelle bei „wittelsbachische Herzog Ludwig“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "stadtturm",
+          "name": "Straubinger Stadtturm",
+          "constructionPeriod": "Baubeginn 1316",
+          "confidence": "plausibel",
+          "sourceId": "wp-straubing",
+          "locator": "Textfundstelle bei „Baubeginn 1316“",
+          "reviewStatus": "Für 1250 ausgeschlossen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Alt- und Neustadt unterscheiden, herzogliche Gründung und Straubinger Donaumarkt belegen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "cham",
+      "name": "Cham",
+      "region": "Altbayern",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 12.667,
+        "latitude": 49.219,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "chambe",
+        "validity": "1210",
+        "confidence": "plausibel",
+        "sourceId": "wp-cham",
+        "locator": "Textfundstelle bei „ecclesia in novo foro chambe“"
+      },
+      "existence": {
+        "value": "Kirche am neuen Markt urkundlich fassbar.",
+        "validity": "1210",
+        "confidence": "plausibel",
+        "sourceId": "wp-cham",
+        "locator": "Textfundstelle bei „ecclesia in novo foro chambe“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Die Markgrafschaft fiel 1204 an die Wittelsbacher; kirchliche Rechte am neuen Markt gingen 1210 an den Deutschen Orden.",
+        "validity": "1204–1210",
+        "confidence": "plausibel",
+        "sourceId": "wp-cham",
+        "locator": "Textfundstelle bei „1204 nach dem Erlöschen“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "marktkirche",
+          "name": "Kirche am neuen Markt",
+          "constructionPeriod": "1210 erwähnt",
+          "confidence": "plausibel",
+          "sourceId": "wp-cham",
+          "locator": "Textfundstelle bei „ecclesia in novo foro chambe“",
+          "reviewStatus": "Identität mit erhaltenem Bau und Bauform offen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Markgrafenrechte, Siedlungsverlagerung und frühere Befestigung getrennt prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "kelheim",
+      "name": "Kelheim",
+      "region": "Altbayern",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 11.873,
+        "latitude": 48.918,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Cheleheim",
+        "validity": "1181",
+        "confidence": "plausibel",
+        "sourceId": "wp-kelheim",
+        "locator": "Textfundstelle bei „Cheleheim“"
+      },
+      "existence": {
+        "value": "Kelheim ist in der Überlieferung der Stadtrechtsverleihung fassbar.",
+        "validity": "1181",
+        "confidence": "plausibel",
+        "sourceId": "wp-kelheim",
+        "locator": "Textfundstelle bei „Stadtrechte wurden Kelheim“",
+        "additionalEvidence": [
+          {
+            "sourceId": "ref-kelheim-town",
+            "locator": "Textfundstelle bei „Bis 1244 werden die beiden Orte getrennt erwähnt“",
+            "note": "Die Siedlungskerne an Altmühl und Donau werden bis 1244 getrennt erwähnt."
+          }
+        ]
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Stadtrechtsverleihung durch den bayerischen Herzog Otto I.",
+        "validity": "1181",
+        "confidence": "plausibel",
+        "sourceId": "wp-kelheim",
+        "locator": "Textfundstelle bei „Stadtrechte wurden Kelheim“"
+      },
+      "landmarks": [
+        {
+          "id": "kelheimer-burg",
+          "name": "Mittelalterliche Kelheimer Burg",
+          "constructionPeriod": "1150 erwähnt",
+          "confidence": "plausibel",
+          "sourceId": "wp-kelheim",
+          "locator": "Textfundstelle bei „1150 erstmals erwähnt“",
+          "reviewStatus": "Heutiges Amtsschloss gehört einer späteren Bauphase an.",
+          "additionalEvidence": [
+            {
+              "sourceId": "ref-kelheim-town",
+              "locator": "Textfundstelle bei „eine ausgedehnte Burganlage“"
+            }
+          ]
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Herzogliche Rechte, Burgstandort und Donau-/Altmühlverkehr prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "burghausen",
+      "name": "Burghausen",
+      "region": "Altbayern",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 12.831,
+        "latitude": 48.16,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "Burghausen ist in einer Urkunde als Reichsgut nachgewiesen.",
+        "validity": "1025",
+        "confidence": "plausibel",
+        "sourceId": "wp-burghausen",
+        "locator": "Textfundstelle bei „älteste bis heute überlieferte Erwähnung“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Seit 1180 im wittelsbachischen Herrschaftsbereich; eine Stadtrechtsverleihung kurz nach 1180 ist eine Vermutung.",
+        "validity": "ab 1180",
+        "confidence": "plausibel",
+        "sourceId": "wp-burghausen",
+        "locator": "Textfundstelle bei „Herrschaftsbereich der Wittelsbacher“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "st-jakob",
+          "name": "Vorgängerbau der Pfarrkirche St. Jakob",
+          "constructionPeriod": "Weihe 1140",
+          "confidence": "plausibel",
+          "sourceId": "wp-burghausen",
+          "locator": "Textfundstelle bei „wurde 1140 geweiht“",
+          "reviewStatus": "Wiederaufbau nach 1353 und heutige Turmform später."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Herzogliche Rechte und mittelalterliche Bauphasen der Burg am Salzachübergang prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "regensburg",
+      "name": "Regensburg",
+      "region": "Bayerischer Donauraum",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 12.097,
+        "latitude": 49.019,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Castra Regina",
+        "validity": "179 n. Chr., antike Bauinschrift",
+        "confidence": "plausibel",
+        "sourceId": "wp-regensburg",
+        "locator": "Textfundstelle bei „Die damals errichtete Bauinschrift“"
+      },
+      "existence": {
+        "value": "Mittelalterliche Siedlung am Südufer der Donau",
+        "validity": "Quelle behandelt den historischen Stadtkern und seine Bebauung im 11.–13. Jahrhundert.",
+        "confidence": "belegt",
+        "sourceId": "unesco-regensburg",
+        "locator": "Outstanding Universal Value, Brief synthesis Absätze 1–2"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Kaiserliches Privileg von 1245 nach früheren Privilegien; Zuständigkeiten von Bürgerschaft, Bischof und Herzog bleiben getrennt zu prüfen.",
+        "validity": "1245",
+        "confidence": "plausibel",
+        "sourceId": "wp-regensburg",
+        "locator": "Textfundstelle bei „10. November 1245“"
+      },
+      "landmarks": [
+        {
+          "id": "steinerne-bruecke",
+          "name": "Steinerne Brücke",
+          "constructionPeriod": "12. Jahrhundert",
+          "confidence": "belegt",
+          "sourceId": "unesco-regensburg",
+          "locator": "Outstanding Universal Value, Brief synthesis Absatz 2",
+          "reviewStatus": "Bauzeit auf Jahrhundertebene belegt. Baugestalt am Stichtag offen."
+        },
+        {
+          "id": "vorgaengerdom-st-peter",
+          "name": "Vorgängerdom St. Peter",
+          "constructionPeriod": "Spätes 8. oder frühes 9. Jahrhundert, Erweiterung Anfang des 11. Jahrhunderts",
+          "confidence": "belegt",
+          "sourceId": "bistum-regensburg-dombau",
+          "locator": "Baugeschichte des Regensburger Doms, erster Absatz",
+          "reviewStatus": "Bauphasen belegt. Darstellung 1250 braucht weitere Prüfung. Heutiger gotischer Neubau ab 1275/76."
+        }
+      ],
+      "economicProfiles": [
+        {
+          "value": "Fernhandelszentrum",
+          "validity": "Mittelalter; die Quelle hebt die Entwicklung des Handels vom 11. bis 14. Jahrhundert hervor.",
+          "confidence": "belegt",
+          "sourceId": "unesco-regensburg",
+          "locator": "Outstanding Universal Value, Kriterien (ii), (iv)",
+          "reviewStatus": "Allgemeines Profil belegt. Waren, Mengen und einzelne Routen zum Stichtag offen."
+        }
+      ],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Städtische, bischöfliche und herzogliche Zuständigkeiten sowie das kaiserliche Privileg von 1245 getrennt prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "passau",
+      "name": "Passau",
+      "region": "Bayerischer Donauraum",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 13.465,
+        "latitude": 48.574,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Batavis",
+        "validity": "römischer Kastellname; kein Stadtname für 1250",
+        "confidence": "plausibel",
+        "sourceId": "wp-passau",
+        "locator": "Textfundstelle bei „das römische Kastell Batavis“"
+      },
+      "existence": {
+        "value": "Der Hof des Passauer Bischofs ist über eine Reiseabrechnung aus der Zeit belegt.",
+        "validity": "1203",
+        "confidence": "plausibel",
+        "sourceId": "wp-passau",
+        "locator": "Textfundstelle bei „November 1203“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Aus dem Besitz des Stifts Niedernburg und weiteren Rechten entwickelte sich die fürstbischöfliche Herrschaft; städtische Handlungsspielräume sind separat zu prüfen.",
+        "validity": "1193–1217",
+        "confidence": "plausibel",
+        "sourceId": "wp-passau",
+        "locator": "Textfundstelle bei „als 1193 das Stift Niedernburg“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "st-johannes-spital",
+          "name": "St.-Johannes-Spital",
+          "constructionPeriod": "1200 gegründet; erhaltene Spitalkirche 1380",
+          "confidence": "plausibel",
+          "sourceId": "wp-passau",
+          "locator": "Textfundstelle bei „des 1200 gegründeten St.-Johannes-Spitals“",
+          "reviewStatus": "Die heute sichtbare Kirche ist für 1250 ausgeschlossen."
+        },
+        {
+          "id": "st-paul",
+          "name": "Mittelalterliche Pfarrkirche St. Paul",
+          "constructionPeriod": "1050 erwähnt",
+          "confidence": "plausibel",
+          "sourceId": "wp-passau",
+          "locator": "Textfundstelle bei „1050 erstmals urkundlich erwähnt“",
+          "reviewStatus": "Der heutige Bau entstand 1663–1678."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Fürstbischöfliche Rechte, städtische Handlungsspielräume und frühe Bauphase der Veste Oberhaus prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "nuernberg",
+      "name": "Nürnberg",
+      "region": "Franken",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 11.077,
+        "latitude": 49.453,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Nŏrenberc",
+        "validity": "1050",
+        "confidence": "plausibel",
+        "sourceId": "wp-nuernberg",
+        "locator": "Textfundstelle bei „Nŏrenberc“"
+      },
+      "existence": {
+        "value": "Nürnberg ist in der Sigena-Urkunde belegt.",
+        "validity": "1050",
+        "confidence": "plausibel",
+        "sourceId": "wp-nuernberg",
+        "locator": "Textfundstelle bei „Sigena-Urkunde“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Das Freiheitsprivileg 1219 ist ein Anhaltspunkt für Reichsstadtstatus; Befugnisse des Burggrafen getrennt ermitteln.",
+        "validity": "1219",
+        "confidence": "plausibel",
+        "sourceId": "wp-nuernberg",
+        "locator": "Textfundstelle bei „Mit dem Großen Freiheitsbrief“"
+      },
+      "landmarks": [
+        {
+          "id": "kaiserburg",
+          "name": "Nürnberger Kaiserburg",
+          "constructionPeriod": "12. Jahrhundert",
+          "confidence": "plausibel",
+          "sourceId": "wp-nuernberg",
+          "locator": "Textfundstelle bei „die unter Konrad III. sowie Friedrich Barbarossa gebaut wurde“",
+          "reviewStatus": "Romanische Kapelle und Heidenturm gesondert datieren."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Freiheitsbrief von 1219, Kaiserburg und Burggrafschaft nach Zuständigkeit trennen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "bamberg",
+      "name": "Bamberg",
+      "region": "Franken",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 10.887,
+        "latitude": 49.891,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Castrum Babenberch",
+        "validity": "902; Name der Burg am Domberg",
+        "confidence": "plausibel",
+        "sourceId": "wp-bamberg",
+        "locator": "Textfundstelle bei „Castrum Babenberch“"
+      },
+      "existence": {
+        "value": "Philipp von Schwaben wurde in Bamberg ermordet.",
+        "validity": "1208",
+        "confidence": "plausibel",
+        "sourceId": "wp-bamberg",
+        "locator": "Textfundstelle bei „1208 wurde König Philipp“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Der Bamberger Bischof erweiterte die Besitzungen des Hochstifts im frühen 12. Jahrhundert; Zuständigkeit innerhalb der Stadt zum Stichtag offen.",
+        "validity": "frühes 12. Jahrhundert",
+        "confidence": "plausibel",
+        "sourceId": "wp-bamberg",
+        "locator": "Textfundstelle bei „die Territorien weiter vergrößern“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "dom",
+          "name": "Bamberger Dom",
+          "constructionPeriod": "Neubau ca. 1190–1237",
+          "confidence": "plausibel",
+          "sourceId": "wp-bamberg",
+          "locator": "Textfundstelle bei „1190–1237 neu erbaut“",
+          "reviewStatus": "Spätere Ausstattung und Türme phasengenau prüfen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Domweihe, bischöfliche Herrschaft und städtische Organe getrennt prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "wuerzburg",
+      "name": "Würzburg",
+      "region": "Franken",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 9.929,
+        "latitude": 49.794,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Herbipolensi",
+        "validity": "1188",
+        "confidence": "plausibel",
+        "sourceId": "wp-wuerzburg",
+        "locator": "Textfundstelle bei „civitate Herbipolensi“"
+      },
+      "existence": {
+        "value": "Würzburg als Ort der Hochzeit Friedrichs I. und Beatrix von Burgund belegt.",
+        "validity": "1156",
+        "confidence": "plausibel",
+        "sourceId": "wp-wuerzburg",
+        "locator": "Textfundstelle bei „17. Juni 1156“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Friedrich I. belehnte Bischof Herold mit der Herzogswürde; staufische Eigengüter in Stadt und Bistum sind zusätzlich bezeugt.",
+        "validity": "1168 und 1188",
+        "confidence": "plausibel",
+        "sourceId": "wp-wuerzburg",
+        "locator": "Textfundstelle bei „mit der Herzogswürde“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Bischöfliche und städtische Rechte, Bauphasen auf dem Marienberg prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "rothenburg",
+      "name": "Rothenburg",
+      "region": "Franken",
+      "modernNameVariants": [
+        "Rothenburg ob der Tauber"
+      ],
+      "position": {
+        "longitude": 10.179,
+        "latitude": 49.377,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "ROTENBVRCH",
+        "validity": "1303; Umschrift im ältesten erhaltenen Stadtsiegel",
+        "confidence": "plausibel",
+        "sourceId": "wp-rothenburg",
+        "locator": "Textfundstelle bei „CIVIVM IN ROTENBVRCH“"
+      },
+      "existence": {
+        "value": "Aus der Siedlung neben der Königsburg entwickelte sich eine Stadt.",
+        "validity": "1172",
+        "confidence": "plausibel",
+        "sourceId": "wp-rothenburg",
+        "locator": "Textfundstelle bei „Im Jahr 1172 erhielt sie Stadtrechte“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Stadtrechte werden für 1172 angesetzt; späterer Reichsstadtstatus separat datieren.",
+        "validity": "1172",
+        "confidence": "plausibel",
+        "sourceId": "wp-rothenburg",
+        "locator": "Textfundstelle bei „Im Jahr 1172 erhielt sie Stadtrechte“"
+      },
+      "landmarks": [
+        {
+          "id": "koenigsburg",
+          "name": "Burg Konrads III. am heutigen Burggarten",
+          "constructionPeriod": "ab 1142",
+          "confidence": "plausibel",
+          "sourceId": "wp-rothenburg",
+          "locator": "Textfundstelle bei „Fläche des heutigen Burggartens“",
+          "reviewStatus": "Form der Burg am Stichtag offen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Staufische Rechte und Zeitpunkt der Reichsstadtentwicklung prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "ansbach",
+      "name": "Ansbach",
+      "region": "Franken",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 10.572,
+        "latitude": 49.301,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Onoldsbach",
+        "validity": "1230",
+        "confidence": "plausibel",
+        "sourceId": "wp-ansbach",
+        "locator": "Textfundstelle bei „Onoldsbach“"
+      },
+      "existence": {
+        "value": "Ansbach wird als Stadt bezeichnet.",
+        "validity": "1221",
+        "confidence": "plausibel",
+        "sourceId": "wp-ansbach",
+        "locator": "Textfundstelle bei „1221 wurde der Ort das erste Mal als Stadt erwähnt“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Würzburger Bischöfe verliehen die Vogtei über Kloster und Stadt erblich an die Herren von Schalkhausen und Dornberg.",
+        "validity": "1144–1157",
+        "confidence": "plausibel",
+        "sourceId": "wp-ansbach",
+        "locator": "Textfundstelle bei „erblichen Vogtei“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "sankt-johannis",
+          "name": "Stadtkirche St. Johannis",
+          "constructionPeriod": "1139 erwähnt",
+          "confidence": "plausibel",
+          "sourceId": "wp-ansbach",
+          "locator": "Textfundstelle bei „1139 wird erstmals die Stadtkirche“",
+          "reviewStatus": "Bauphase 1250 offen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Stift und Siedlung unterscheiden, spätere Zollernrechte zeitlich abgrenzen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "augsburg",
+      "name": "Augsburg",
+      "region": "Schwaben",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 10.898,
+        "latitude": 48.368,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Augsburg",
+        "validity": "1238",
+        "confidence": "plausibel",
+        "sourceId": "wp-augsburg",
+        "locator": "Textfundstelle bei „1238 schließlich als Augsburg“"
+      },
+      "existence": {
+        "value": "Das Stadtrecht ist für 1156 fassbar.",
+        "validity": "1156",
+        "confidence": "plausibel",
+        "sourceId": "wp-augsburg",
+        "locator": "Textfundstelle bei „erhielt Augsburg durch Kaiser Friedrich Barbarossa“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "1156 Stadtrecht; weitergehende Siegel- und Besteuerungsrechte datieren erst 1251.",
+        "validity": "1156, 1251",
+        "confidence": "plausibel",
+        "sourceId": "wp-augsburg",
+        "locator": "Textfundstelle bei „das Recht auf Führung eines Siegels“"
+      },
+      "landmarks": [],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Bischöfliche und städtische Rechte prüfen und späteren reichsstädtischen Status datieren.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "ulm",
+      "name": "Ulm",
+      "region": "Schwaben",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 9.993,
+        "latitude": 48.398,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Hulma",
+        "validity": "854",
+        "confidence": "plausibel",
+        "sourceId": "wp-ulm",
+        "locator": "Textfundstelle bei „„Hulma““"
+      },
+      "existence": {
+        "value": "Die befestigte Stadt hielt der Belagerung durch Heinrich Raspe stand.",
+        "validity": "1246",
+        "confidence": "plausibel",
+        "sourceId": "wp-ulm",
+        "locator": "Textfundstelle bei „Winter 1246“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Stadt und Reichsstadt im späten 12. Jahrhundert laut Überblick; Verhältnis von Stadtgemeinde und Staufern gesondert prüfen.",
+        "validity": "1181–1184",
+        "confidence": "plausibel",
+        "sourceId": "wp-ulm",
+        "locator": "Textfundstelle bei „1181 wurde Ulm zur Stadt erhoben“"
+      },
+      "landmarks": [
+        {
+          "id": "pfalz",
+          "name": "Staufische Königspfalz",
+          "constructionPeriod": "Wiederaufbau ab 1140",
+          "confidence": "plausibel",
+          "sourceId": "wp-ulm",
+          "locator": "Textfundstelle bei „Pfalz ab 1140“",
+          "reviewStatus": "Baugestalt 1250 offen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Pfalz, städtische Rechte und frühere Pfarrkirche prüfen. Münsterbau gesondert datieren.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "konstanz",
+      "name": "Konstanz",
+      "region": "Schwaben",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 9.175,
+        "latitude": 47.661,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Constantia",
+        "validity": "um 525",
+        "confidence": "plausibel",
+        "sourceId": "wp-konstanz",
+        "locator": "Textfundstelle bei „Ortsnamens Constantia“"
+      },
+      "existence": {
+        "value": "Der Ortsname ist bereits im frühen Mittelalter literarisch fassbar.",
+        "validity": "um 525",
+        "confidence": "plausibel",
+        "sourceId": "wp-konstanz",
+        "locator": "Textfundstelle bei „erste sicher überlieferte Erwähnung des Ortsnamens“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Städtische Autonomie seit 1192/1213; Rechte und Steuereinnahmen von Bischof und Reich bestanden nebeneinander. Die Einordnung als Reichsstadt ist umstritten.",
+        "validity": "ab 1192/1213",
+        "confidence": "strittig",
+        "sourceId": "wp-konstanz",
+        "locator": "Textfundstelle bei „Da die Stadt Konstanz ihre Steuern nachweislich zur Hälfte“"
+      },
+      "landmarks": [],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Stadt und Bistum auseinanderhalten, Rheinübergang und Münsterbauphasen prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "ravensburg",
+      "name": "Ravensburg",
+      "region": "Schwaben",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 9.612,
+        "latitude": 47.783,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Ravensberc",
+        "validity": "1231",
+        "confidence": "plausibel",
+        "sourceId": "wp-ravensburg",
+        "locator": "Textfundstelle bei „Ravensberc“"
+      },
+      "existence": {
+        "value": "Ravensburg ist urkundlich belegt; der Stadtkern entwickelte sich aus der Siedlung unter der Burg.",
+        "validity": "1088",
+        "confidence": "plausibel",
+        "sourceId": "wp-ravensburg",
+        "locator": "Textfundstelle bei „Urkundlich wurde Ravensburg erstmals 1088 erwähnt“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Nach welfischem Erbvertrag staufischer Hausbesitz; spätere Reichsstadtrechte gesondert datieren.",
+        "validity": "spätes 12.–13. Jahrhundert",
+        "confidence": "plausibel",
+        "sourceId": "wp-ravensburg",
+        "locator": "Textfundstelle bei „Fortan gehörte Ravensburg zum Hausbesitz der Staufer“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "ravensburg",
+          "name": "Welfische Stammburg Ravensburg",
+          "constructionPeriod": "1088 erwähnt",
+          "confidence": "plausibel",
+          "sourceId": "wp-ravensburg",
+          "locator": "Textfundstelle bei „mächtigen Stammburg“",
+          "reviewStatus": "Baugestalt im 13. Jahrhundert offen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Burg und Stadt sowie den Übergang zur Reichsstadt prüfen. Spätere Fernhandelsgesellschaft separat datieren.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "mainz",
+      "name": "Mainz",
+      "region": "Rhein/Pfalz",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 8.273,
+        "latitude": 50.0,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "Mainzer Bürger erhielten die Stadtfreiheit.",
+        "validity": "1244",
+        "confidence": "plausibel",
+        "sourceId": "wp-mainz",
+        "locator": "Textfundstelle bei „Gewährung der Stadtfreiheit“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Stadtfreiheit ab 1244; erzbischöfliche Rechte gesondert prüfen.",
+        "validity": "1244–1462",
+        "confidence": "plausibel",
+        "sourceId": "wp-mainz",
+        "locator": "Textfundstelle bei „Gewährung der Stadtfreiheit“"
+      },
+      "landmarks": [],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Stadtprivilegien, erzbischöfliche Rechte und Rheinhafen getrennt prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "worms",
+      "name": "Worms",
+      "region": "Rhein/Pfalz",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 8.359,
+        "latitude": 49.63,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "Worms war Verhandlungsort des Wormser Konkordats.",
+        "validity": "1122",
+        "confidence": "plausibel",
+        "sourceId": "wp-worms",
+        "locator": "Textfundstelle bei „Wormser Konkordat geschlossen“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Freiheitsrechte seit 1184; der Konflikt zwischen Stadt und Bischof verlief parallel.",
+        "validity": "ab 1184",
+        "confidence": "plausibel",
+        "sourceId": "wp-worms",
+        "locator": "Textfundstelle bei „umfangreiche Freiheitsrechte ein“"
+      },
+      "landmarks": [
+        {
+          "id": "mikwe",
+          "name": "Mikwe im jüdischen Viertel",
+          "constructionPeriod": "1185/86",
+          "confidence": "plausibel",
+          "sourceId": "wp-worms",
+          "locator": "Textfundstelle bei „Mikwe von 1185/86“",
+          "reviewStatus": "Baugestalt am Stichtag gesondert prüfen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Bischof, Stadtgemeinde und Rechtsräume des jüdischen Viertels getrennt prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "speyer",
+      "name": "Speyer",
+      "region": "Rhein/Pfalz",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 8.442,
+        "latitude": 49.317,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Spira",
+        "validity": "um 600 laut Überblick",
+        "confidence": "plausibel",
+        "sourceId": "wp-speyer",
+        "locator": "Textfundstelle bei „wurde als Spira um 600“"
+      },
+      "existence": {
+        "value": "Speyerer Bürger erhielten Freiheitsprivilegien.",
+        "validity": "1111",
+        "confidence": "plausibel",
+        "sourceId": "wp-speyer",
+        "locator": "Textfundstelle bei „im Jahre 1111 der Stadt umfassende Privilegien“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Kaiserliche Privilegien von 1111 als eigener Rechtsbefund; Umfang bischöflicher und städtischer Zuständigkeiten 1250 offen.",
+        "validity": "1111",
+        "confidence": "plausibel",
+        "sourceId": "wp-speyer",
+        "locator": "Textfundstelle bei „im Jahre 1111 der Stadt umfassende Privilegien“"
+      },
+      "landmarks": [
+        {
+          "id": "altpoertel",
+          "name": "Unterbau des westlichen Stadttores",
+          "constructionPeriod": "1230–1250",
+          "confidence": "plausibel",
+          "sourceId": "wp-speyer",
+          "locator": "Textfundstelle bei „unteren Teile des Tores“",
+          "reviewStatus": "Fertigstellung zum 1. Juli 1250 offen; Obergeschoss und Dach später."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Bischofsrechte und Stadtrechte trennen. Dom und Rheinufer in ihrer mittelalterlichen Gestalt prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "heidelberg",
+      "name": "Heidelberg",
+      "region": "Rhein/Pfalz",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 8.706,
+        "latitude": 49.412,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "Heidelberg ist erstmals schriftlich bezeugt.",
+        "validity": "1196",
+        "confidence": "plausibel",
+        "sourceId": "wp-heidelberg",
+        "locator": "Textfundstelle bei „Erwähnung Heidelbergs stammt aus dem Jahr 1196“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Wormser Heidelberg wurde 1225 dem Pfalzgrafen bei Rhein als Lehen übertragen.",
+        "validity": "1225",
+        "confidence": "plausibel",
+        "sourceId": "wp-heidelberg",
+        "locator": "Textfundstelle bei „das vormals Wormser Heidelberg als Lehen“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "obere-burg",
+          "name": "Obere Burg auf der Molkenkur",
+          "constructionPeriod": "12. Jahrhundert",
+          "confidence": "plausibel",
+          "sourceId": "wp-heidelberg",
+          "locator": "Textfundstelle bei „Oberen Burg auf der Molkenkur“",
+          "reviewStatus": "Bauphasen beider Burgstandorte separat prüfen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Pfalzgräfliche Rechte, ältere Burgstandorte und Stadterwähnungen prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "erfurt",
+      "name": "Erfurt",
+      "region": "Mitteldeutschland",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 11.029,
+        "latitude": 50.978,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Erphesfurt",
+        "validity": "742; Brief des Bonifatius an Zacharias II.",
+        "confidence": "plausibel",
+        "sourceId": "wp-erfurt",
+        "locator": "Textfundstelle bei „welcher ‚Erphesfurt‘ heißt“"
+      },
+      "existence": {
+        "value": "Der königliche Hoftag und der Einsturz einer Latrine belegen die hochmittelalterliche Stadt.",
+        "validity": "1184",
+        "confidence": "plausibel",
+        "sourceId": "wp-erfurt",
+        "locator": "Textfundstelle bei „1184 kam es zum Erfurter“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Der Mainzer Erzbischof blieb Grund- und Stadtherr, während Rat und Bürgerschaft kommunale Selbstverwaltung erlangten.",
+        "validity": "1141–1255 laut Stadtchronik",
+        "confidence": "belegt",
+        "sourceId": "ref-erfurt-stadtchronik",
+        "locator": "Abschnitt „1141 bis 1255“, erster Absatz"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Die Verwaltung der Stadt ging laut Stadtchronik an einen autonomen Rat aus 14 Ratsherren über.",
+        "validity": "vor 1250",
+        "confidence": "belegt",
+        "sourceId": "ref-erfurt-stadtchronik",
+        "locator": "Abschnitt „Vor 1250“"
+      },
+      "landmarks": [
+        {
+          "id": "kraemerbruecke",
+          "name": "Ältere Krämerbrücke",
+          "constructionPeriod": "1117 erwähnt; steinerner Neubau 1325",
+          "confidence": "plausibel",
+          "sourceId": "wp-erfurt",
+          "locator": "Textfundstelle bei „die 1117 erstmals erwähnt“",
+          "reviewStatus": "Steinbrücke und heutige Häuserzeile für 1250 ausgeschlossen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Mainzer Rechte, Rat und frühe Handelsnachweise trennen. Universität und Brückenbauphasen datieren.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Mainzer Stadtherrschaft und Ratsverwaltung sind belegt. Gerichtsbarkeit, weitere Zuständigkeiten und ihr konkreter Vollzug am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "eisenach",
+      "name": "Eisenach",
+      "region": "Mitteldeutschland",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 10.316,
+        "latitude": 50.975,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Isenacha",
+        "validity": "1150",
+        "confidence": "plausibel",
+        "sourceId": "wp-eisenach",
+        "locator": "Textfundstelle bei „de Isenacha“"
+      },
+      "existence": {
+        "value": "Eisenach als landgräfliche Stadt nahe dem Petersberg bezeugt.",
+        "validity": "1180er Jahre",
+        "confidence": "plausibel",
+        "sourceId": "wp-eisenach",
+        "locator": "Textfundstelle bei „als landgräfliche Civitas“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Heinrich Raspe bestätigte die Rechte und Freiheiten der Stadt; spätere Herrschaft im Erbfolgekonflikt gesondert prüfen.",
+        "validity": "1246",
+        "confidence": "plausibel",
+        "sourceId": "wp-eisenach",
+        "locator": "Textfundstelle bei „1246 bestätigte Heinrich Raspe“"
+      },
+      "landmarks": [
+        {
+          "id": "wartburg",
+          "name": "Wartburg",
+          "constructionPeriod": "1080 erstmals erwähnt",
+          "confidence": "plausibel",
+          "sourceId": "wp-eisenach",
+          "locator": "Textfundstelle bei „1080 wurde die Wartburg erstmals“",
+          "reviewStatus": "Sichtbare spätere Bauteile separat prüfen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Thüringischer Erbfolgestreit und örtliche Stellung im Jahr 1250 prüfen. Wartburg separat datieren.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "meissen",
+      "name": "Meißen",
+      "region": "Mitteldeutschland",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 13.47,
+        "latitude": 51.164,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Misnia",
+        "validity": "um 929 laut Überblick; Name der Burg",
+        "confidence": "plausibel",
+        "sourceId": "wp-meissen",
+        "locator": "Textfundstelle bei „gegründeten Burg Misnia“"
+      },
+      "existence": {
+        "value": "Augustiner-Chorherrenstift St. Afra in Meißen gegründet.",
+        "validity": "1205",
+        "confidence": "plausibel",
+        "sourceId": "wp-meissen",
+        "locator": "Textfundstelle bei „gründete 1205 das Augustiner-Chorherrenstift“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Heinrich III. der Erlauchte aus dem Haus Wettin war Markgraf von Meißen.",
+        "validity": "1221–1288; zunächst unter Vormundschaft",
+        "confidence": "belegt",
+        "sourceId": "ref-ndb-heinrich-erlauchte",
+        "locator": "Neue Deutsche Biographie, S. 373, Genealogie und Biographie; Allgemeine Deutsche Biographie, S. 544, Eingangssatz"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "dom",
+          "name": "Gotischer Meißner Dom",
+          "constructionPeriod": "Baubeginn um 1250 nach Ortsüberblick, um 1260 nach Bauwerksartikel",
+          "confidence": "strittig",
+          "sourceId": "wp-meissen",
+          "locator": "Textfundstelle bei „Um 1250 wurde mit dem Bau des Doms begonnen“",
+          "reviewStatus": "Ein gotischer Bauzustand für den 1. Juli 1250 ist unbelegt. Der romanische Vorgängerbau kommt als Architekturvorlage in Betracht; seine Gestalt am Stichtag bleibt offen.",
+          "additionalEvidence": [
+            {
+              "sourceId": "wp-meissner-dom",
+              "locator": "Abschnitte „Bau des Doms als Hallenkirche“ (Textanker „Um 1260“) und „Vorgängerbau als Basilika“"
+            }
+          ]
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Markgraf, Bischof und Burgberg nach Funktionen trennen. Heutige Albrechtsburg zeitlich abgrenzen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Die markgräfliche Herrschaft auf territorialer Ebene ist belegt. Die lokalen Rechte des Bischofs, der Stadt und des Markgrafen am 1. Juli 1250 bleiben zu trennen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "leipzig",
+      "name": "Leipzig",
+      "region": "Mitteldeutschland",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 12.375,
+        "latitude": 51.34,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Libzi",
+        "validity": "1015",
+        "confidence": "plausibel",
+        "sourceId": "wp-leipzig",
+        "locator": "Textfundstelle bei „urbs Libzi“"
+      },
+      "existence": {
+        "value": "Thietmar von Merseburg erwähnt Leipzig in seiner Chronik.",
+        "validity": "1015",
+        "confidence": "plausibel",
+        "sourceId": "wp-leipzig",
+        "locator": "Textfundstelle bei „urbs Libzi“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Stadt- und Marktprivilegien um 1165 unter dem Meißner Markgrafen Otto.",
+        "validity": "um 1165",
+        "confidence": "plausibel",
+        "sourceId": "wp-leipzig",
+        "locator": "Textfundstelle bei „das vom Meißner Markgrafen Otto“"
+      },
+      "landmarks": [],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Stadt- und Marktprivileg, wettinische Stellung und historische Messeentwicklung getrennt datieren.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "prag",
+      "name": "Prag",
+      "region": "Böhmen",
+      "modernNameVariants": [
+        "Praha"
+      ],
+      "position": {
+        "longitude": 14.421,
+        "latitude": 50.087,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "Die Prager Altstadt wurde zur Königsstadt erhoben.",
+        "validity": "um 1230",
+        "confidence": "plausibel",
+        "sourceId": "wp-prag",
+        "locator": "Textfundstelle bei „Um 1230 wurde die seit der Frühgeschichte“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Königsstadt unter den Přemysliden; einzelne Rechtsräume beider Moldauufer getrennt prüfen.",
+        "validity": "um 1230",
+        "confidence": "plausibel",
+        "sourceId": "wp-prag",
+        "locator": "Textfundstelle bei „Um 1230 wurde die seit der Frühgeschichte“"
+      },
+      "landmarks": [
+        {
+          "id": "prager-burg",
+          "name": "Prager Burg",
+          "constructionPeriod": "Anlage im 9. Jahrhundert",
+          "confidence": "plausibel",
+          "sourceId": "wp-prag",
+          "locator": "Textfundstelle bei „Im 9. Jahrhundert wurde die Prager Burg“",
+          "reviewStatus": "Spätere Bauphasen des Veitsdoms und der Burg separat prüfen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Burg, Altstadt und weitere Siedlungskerne einzeln datieren. Stadtrechte und königliche Zuständigkeit trennen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "eger",
+      "name": "Eger",
+      "region": "Böhmen",
+      "modernNameVariants": [
+        "Cheb"
+      ],
+      "position": {
+        "longitude": 12.371,
+        "latitude": 50.079,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Egire",
+        "validity": "1061",
+        "confidence": "plausibel",
+        "sourceId": "wp-eger",
+        "locator": "Textfundstelle bei „als Egire erwähnt“"
+      },
+      "existence": {
+        "value": "Eger ist urkundlich als Egire bezeugt.",
+        "validity": "1061",
+        "confidence": "plausibel",
+        "sourceId": "wp-eger",
+        "locator": "Textfundstelle bei „als Egire erwähnt“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Eger kam 1167 in staufischen Besitz. Reichsrechte, staufische Besitzrechte und lokale Rechte sind für 1250 institutionell weiter zu trennen.",
+        "validity": "ab 1167",
+        "confidence": "plausibel",
+        "sourceId": "wp-eger",
+        "locator": "Textfundstelle bei „1167 kam Eger in den Besitz“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Nürnberger Stadtrecht seit 1242; späterer Reichsstadtstatus 1277 und böhmische Verpfändung 1322.",
+        "validity": "1242, 1277, 1322",
+        "confidence": "plausibel",
+        "sourceId": "wp-eger",
+        "locator": "Textfundstelle bei „1242 erhielt Eger Nürnberger Stadtrecht“"
+      },
+      "landmarks": [
+        {
+          "id": "kaiserpfalz",
+          "name": "Staufische Kaiserpfalz mit Doppelkapelle",
+          "constructionPeriod": "2. Hälfte 12. Jahrhundert; Doppelkapelle 1179–1188",
+          "confidence": "plausibel",
+          "sourceId": "wp-eger",
+          "locator": "Textfundstelle bei „romanische Doppelkapelle aus den Jahren“",
+          "reviewStatus": "Palas, Kapelle und erhaltene Befestigung beim Entwurf phasengenau unterscheiden.",
+          "additionalEvidence": [
+            {
+              "sourceId": "ref-cheb-castle",
+              "locator": "Textfundstelle bei „zur Kaiserpfalz, dem einzigen Vertreter“"
+            }
+          ]
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Reichsrechte, staufische Kaiserpfalz und die spätere böhmische Verpfändung unterscheiden.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "alt-pilsen",
+      "name": "Alt-Pilsen",
+      "region": "Böhmen",
+      "modernNameVariants": [
+        "Starý Plzenec"
+      ],
+      "position": {
+        "longitude": 13.474,
+        "latitude": 49.697,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Pilisin",
+        "validity": "976; Thietmars Bericht entstand später",
+        "confidence": "plausibel",
+        "sourceId": "wp-alt-pilsen",
+        "locator": "Textfundstelle bei „proelium ad Pilisin“"
+      },
+      "existence": {
+        "value": "Die ältere Burgsiedlung an der Úslava ist durch Thietmars Bericht über ein Gefecht von 976 belegt.",
+        "validity": "976",
+        "confidence": "plausibel",
+        "sourceId": "wp-alt-pilsen",
+        "locator": "Textfundstelle bei „proelium ad Pilisin“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Frühmittelalterlicher Verwaltungsort der Přemysliden; Reichweite der älteren Burgverwaltung um 1250 offen.",
+        "validity": "10.–13. Jahrhundert",
+        "confidence": "plausibel",
+        "sourceId": "wp-alt-pilsen",
+        "locator": "Textfundstelle bei „Verwaltungszentrum der Přemysliden“",
+        "additionalEvidence": [
+          {
+            "sourceId": "ref-plzen-town",
+            "locator": "Textfundstelle bei „1224-1228 je uváděn“",
+            "note": "Für 1224–1228 wird der spätere Wenzel I. als Pilsener Herzog bezeichnet. Zugang zu Herrschaft oder Burg im Jahr 1250 bleibt offen."
+          }
+        ]
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "hurka-rotunde",
+          "name": "Rotunde St. Peter und Paul auf dem Hůrka",
+          "constructionPeriod": "zweite Hälfte des 10. Jahrhunderts laut Überblick",
+          "confidence": "plausibel",
+          "sourceId": "wp-alt-pilsen",
+          "locator": "Textfundstelle bei „Rotunde auf dem Hügel Hůrka“",
+          "reviewStatus": "Bauzustand 1250 und spätere Rekonstruktion separat prüfen."
+        },
+        {
+          "id": "neu-pilsen",
+          "name": "Neu-Pilsen: eigenständige Stadtanlage",
+          "constructionPeriod": "um 1295",
+          "confidence": "plausibel",
+          "sourceId": "wp-alt-pilsen",
+          "locator": "Textfundstelle bei „um 1295 die Stadt Neu Pilsen“",
+          "reviewStatus": "Für 1250 ausgeschlossen. Der Anker bezeichnet Starý Plzenec."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Frühen Burg- und Siedlungsplatz prüfen. Das jüngere Pilsen liegt an einem eigenen Standort.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "leitmeritz",
+      "name": "Leitmeritz",
+      "region": "Böhmen",
+      "modernNameVariants": [
+        "Litoměřice"
+      ],
+      "position": {
+        "longitude": 14.132,
+        "latitude": 50.534,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "Planmäßige Stadtgründung beim älteren Burgberg.",
+        "validity": "um 1225",
+        "confidence": "plausibel",
+        "sourceId": "wp-leitmeritz",
+        "locator": "Textfundstelle bei „Um 1225 wurde die Stadt formell gegründet“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Bürgerrechte nach Magdeburger Recht, genaue stadtherrliche Zuständigkeiten zum Stichtag offen.",
+        "validity": "um 1225",
+        "confidence": "plausibel",
+        "sourceId": "wp-leitmeritz",
+        "locator": "Textfundstelle bei „nach Magdeburger Recht“"
+      },
+      "landmarks": [
+        {
+          "id": "allerheiligen",
+          "name": "Stadtkirche Allerheiligen",
+          "constructionPeriod": "1235 erwähnt",
+          "confidence": "plausibel",
+          "sourceId": "wp-leitmeritz",
+          "locator": "Textfundstelle bei „Allerheiligen (1235 erwähnt)“",
+          "reviewStatus": "Baugestalt am Stichtag offen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Königliche Stadtentwicklung, Stift und Elbhandel nach Zeit und Ort prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "bruenn",
+      "name": "Brünn",
+      "region": "Mähren",
+      "modernNameVariants": [
+        "Brno"
+      ],
+      "position": {
+        "longitude": 16.608,
+        "latitude": 49.195,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "Brünn ist als Siedlung erwähnt.",
+        "validity": "1091",
+        "confidence": "plausibel",
+        "sourceId": "wp-bruenn",
+        "locator": "Textfundstelle bei „1091 fand zum ersten Mal“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Königsstadt mit Stadtrechten unter Wenzel I. seit 1243.",
+        "validity": "1243",
+        "confidence": "plausibel",
+        "sourceId": "wp-bruenn",
+        "locator": "Textfundstelle bei „1243 von Wenzel I.“"
+      },
+      "landmarks": [],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Stadtrechtsurkunden und Datierung des Spielberg unterscheiden.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "olmuetz",
+      "name": "Olmütz",
+      "region": "Mähren",
+      "modernNameVariants": [
+        "Olomouc"
+      ],
+      "position": {
+        "longitude": 17.251,
+        "latitude": 49.594,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Olomuc",
+        "validity": "12. Jahrhundert",
+        "confidence": "plausibel",
+        "sourceId": "wp-olmuetz",
+        "locator": "Textfundstelle bei „waren „Olomuc“ und „Olmuc““"
+      },
+      "existence": {
+        "value": "Olmütz ist als Königsstadt erwähnt.",
+        "validity": "1248",
+        "confidence": "plausibel",
+        "sourceId": "wp-olmuetz",
+        "locator": "Textfundstelle bei „1248 wurde Olomouc erstmals“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Königsstadtbeleg 1248; Bistum seit 1063. Rechtsräume des Bischofs und der Stadt gesondert untersuchen.",
+        "validity": "1063 und 1248",
+        "confidence": "plausibel",
+        "sourceId": "wp-olmuetz",
+        "locator": "Textfundstelle bei „1248 wurde Olomouc erstmals“"
+      },
+      "landmarks": [
+        {
+          "id": "wenzelsdom",
+          "name": "Romanischer Wenzelsdom",
+          "constructionPeriod": "1107–1131",
+          "confidence": "plausibel",
+          "sourceId": "wp-olmuetz",
+          "locator": "Textfundstelle bei „errichtet von 1107 bis 1131“",
+          "reviewStatus": "Gotische und neugotische Umbauten sind später."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Bischofssitz und königliche Stadt nach Zuständigkeit trennen. Stadterhebung und Bauphasen prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "znaim",
+      "name": "Znaim",
+      "region": "Mähren",
+      "modernNameVariants": [
+        "Znojmo"
+      ],
+      "position": {
+        "longitude": 16.049,
+        "latitude": 48.855,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Znoima",
+        "validity": "Hochmittelalter; Einzelbeleg offen",
+        "confidence": "plausibel",
+        "sourceId": "wp-znaim",
+        "locator": "Textfundstelle bei „Das alte Znoima“"
+      },
+      "existence": {
+        "value": "Die Neustadt ist als Königsstadt bezeugt.",
+        "validity": "1226",
+        "confidence": "plausibel",
+        "sourceId": "wp-znaim",
+        "locator": "Textfundstelle bei „Im Jahr 1226 wurde Znaim“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Ottokar I. Přemysl erhob Znaim zur Königsstadt.",
+        "validity": "1226",
+        "confidence": "plausibel",
+        "sourceId": "wp-znaim",
+        "locator": "Textfundstelle bei „Im Jahr 1226 wurde Znaim“"
+      },
+      "landmarks": [],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Stadtprivileg, Burg und Rotunde getrennt belegen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "wien",
+      "name": "Wien",
+      "region": "Österreich/Steiermark",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 16.373,
+        "latitude": 48.208,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Weniam",
+        "validity": "881; Referenz auf Stadt oder Wienfluss strittig",
+        "confidence": "strittig",
+        "sourceId": "wp-wien",
+        "locator": "Textfundstelle bei „apud Weniam“"
+      },
+      "existence": {
+        "value": "Stadtrechtsverleihung in Wien.",
+        "validity": "1221",
+        "confidence": "plausibel",
+        "sourceId": "wp-wien",
+        "locator": "Textfundstelle bei „Stadtrechtsverleihung 1221“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Umstrittene Babenberger Nachfolge. Margarete und Gertrud sind als konkurrierende Anspruchsträgerinnen zu erfassen; Gertrud war seit 1248 mit Hermann VI. von Baden verheiratet. Ottokars Wahl wird auf 1251 datiert.",
+        "validity": "1246–1251 (österreichisches Interregnum)",
+        "confidence": "strittig",
+        "sourceId": "ref-wien-geschichte",
+        "locator": "Textfundstelle bei „Tod des letzten Babenbergers Friedrichs II.“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Stadtrechtsverleihung 1221; Ausgestaltung der Rechte um 1250 offen.",
+        "validity": "1221",
+        "confidence": "plausibel",
+        "sourceId": "wp-wien",
+        "locator": "Textfundstelle bei „Stadtrechtsverleihung 1221“"
+      },
+      "landmarks": [
+        {
+          "id": "st-stephan",
+          "name": "Pfarrkirche St. Stephan: romanische Kirche und Westbau",
+          "constructionPeriod": "Weihe 1147; Neubau 1230–1250",
+          "confidence": "belegt",
+          "sourceId": "ref-vienna-st-stephen",
+          "locator": "Textfundstelle bei „Zwischen 1230 und 1250“",
+          "reviewStatus": "Baufortschritt am Stichtag offen. Spätgotische Silhouette ausgeschlossen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Stadtrecht, Handlungsspielraum der Bürger und konkurrierende Herrschaft nach 1246 prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "linz",
+      "name": "Linz",
+      "region": "Österreich/Steiermark",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 14.286,
+        "latitude": 48.306,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Linze",
+        "validity": "799",
+        "confidence": "plausibel",
+        "sourceId": "wp-linz",
+        "locator": "Textfundstelle bei „als „Linze““"
+      },
+      "existence": {
+        "value": "Planmäßige Stadtanlage mit älterem Siedlungskern.",
+        "validity": "1207",
+        "confidence": "plausibel",
+        "sourceId": "wp-linz",
+        "locator": "Textfundstelle bei „1207 planmäßig angelegt“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Umstrittene Babenberger Nachfolge. Margarete und Gertrud sind als konkurrierende Anspruchsträgerinnen zu erfassen; Gertrud war seit 1248 mit Hermann VI. von Baden verheiratet. Ottokars Wahl wird auf 1251 datiert.",
+        "validity": "1246–1251 (österreichisches Interregnum)",
+        "confidence": "strittig",
+        "sourceId": "ref-wien-geschichte",
+        "locator": "Textfundstelle bei „Tod des letzten Babenbergers Friedrichs II.“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Stadtsiegel ist in einer Urkunde von 1242 bezeugt; Machtverteilung im Interregnum bleibt offen.",
+        "validity": "1242",
+        "confidence": "plausibel",
+        "sourceId": "wp-linz",
+        "locator": "Textfundstelle bei „Der Gebrauch eines Stadtsiegels ist seit 1242“"
+      },
+      "landmarks": [
+        {
+          "id": "hauptplatz",
+          "name": "Linzer Hauptplatz",
+          "constructionPeriod": "um 1230 angelegt",
+          "confidence": "plausibel",
+          "sourceId": "wp-linz",
+          "locator": "Textfundstelle bei „um das Jahr 1230 angelegte Hauptplatz“",
+          "reviewStatus": "Bebauung und Platzgestalt um 1250 offen; barocke Säule ausgeschlossen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Erwähnungen als Stadt, Donaumarkt und tatsächliche Kontrolle am Stichtag prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "krems",
+      "name": "Krems",
+      "region": "Österreich/Steiermark",
+      "modernNameVariants": [
+        "Krems an der Donau"
+      ],
+      "position": {
+        "longitude": 15.602,
+        "latitude": 48.41,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "Eine Pfarre ist für Krems bezeugt.",
+        "validity": "1014",
+        "confidence": "plausibel",
+        "sourceId": "wp-krems",
+        "locator": "Textfundstelle bei „1014 wurde die Pfarre Krems“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Umstrittene Babenberger Nachfolge. Margarete und Gertrud sind als konkurrierende Anspruchsträgerinnen zu erfassen; Gertrud war seit 1248 mit Hermann VI. von Baden verheiratet. Ottokars Wahl wird auf 1251 datiert.",
+        "validity": "1246–1251 (österreichisches Interregnum)",
+        "confidence": "strittig",
+        "sourceId": "ref-wien-geschichte",
+        "locator": "Textfundstelle bei „Tod des letzten Babenbergers Friedrichs II.“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Älteste überlieferte schriftliche Stadtrechtsfassung von 1305; eine ältere babenbergische Grundlage ist möglich.",
+        "validity": "1305, möglicher Vorgänger",
+        "confidence": "plausibel",
+        "sourceId": "wp-krems",
+        "locator": "Textfundstelle bei „das älteste geschriebene Stadtrecht“"
+      },
+      "landmarks": [
+        {
+          "id": "dominikaner",
+          "name": "Dominikanerkirche und Kloster",
+          "constructionPeriod": "Bau kurz nach 1236 begonnen",
+          "confidence": "plausibel",
+          "sourceId": "wp-krems",
+          "locator": "Textfundstelle bei „1236 wurde den Dominikanern“",
+          "reviewStatus": "Baufortschritt 1250 offen; barocke Ausgestaltung später."
+        }
+      ],
+      "economicProfiles": [
+        {
+          "value": "Weinbau im regionalen Umfeld zwischen Melk und Krems",
+          "validity": "UNESCO verortet den Beginn des klösterlichen Anbaus an den Hängen der Wachau um 800 und beschreibt die weitere Entwicklung über Jahrhunderte.",
+          "confidence": "belegt",
+          "sourceId": "unesco-wachau-weinbau",
+          "locator": "Outstanding Universal Value, Brief synthesis, Absätze 1–2",
+          "reviewStatus": "Regionaler Beleg für die Wachau. Die Stadt Krems, ihre Weinproduktion und ihr Weinhandel am Stichtag brauchen eigene Belege."
+        }
+      ],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Krems und Stein am Donausystem unterscheiden. Weinwirtschaft, Rechtsstellung und Kontrolle belegen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "graz",
+      "name": "Graz",
+      "region": "Österreich/Steiermark",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 15.438,
+        "latitude": 47.071,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Gratz",
+        "validity": "ältere deutsche Variante; Datierung im Überblick offen",
+        "confidence": "plausibel",
+        "sourceId": "wp-graz",
+        "locator": "Textfundstelle bei „lauteten Gratz“"
+      },
+      "existence": {
+        "value": "Erwähnung durch Udalrich von Graz als Schenkungszeuge.",
+        "validity": "1140",
+        "confidence": "plausibel",
+        "sourceId": "wp-graz",
+        "locator": "Textfundstelle bei „gesicherte Erwähnung von Graz“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Der Tod des Babenberger Herzogs Friedrich II. eröffnete auch die steirische Nachfolgefrage; die spätere ungarische Herrschaft liefert keinen Beleg der Grazer Kontrolle im Juli 1250.",
+        "validity": "ab 1246",
+        "confidence": "strittig",
+        "sourceId": "wp-austria",
+        "locator": "Textfundstelle bei „Die Steiermark fiel kurzzeitig an Ungarn“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Ein großer Markt am heutigen Hauptplatz wird um 1160 angesetzt; Herrschaft im steirischen Erbkonflikt bleibt offen.",
+        "validity": "um 1160",
+        "confidence": "plausibel",
+        "sourceId": "wp-graz",
+        "locator": "Textfundstelle bei „um 1160 fällt die Gründung“"
+      },
+      "landmarks": [
+        {
+          "id": "schlossberg",
+          "name": "Burg auf dem Grazer Schloßberg",
+          "constructionPeriod": "Festungsfunktion ab 1125 laut Überblick",
+          "confidence": "plausibel",
+          "sourceId": "wp-graz",
+          "locator": "Textfundstelle bei „zwischen 1125 und 1809 als Festung“",
+          "reviewStatus": "Keine Ableitung der Baugestalt 1250 aus neuzeitlicher Festung oder Uhrturm."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Städtische Entwicklung, Schlossberg und steirische Erbfolge am Stichtag prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "salzburg",
+      "name": "Salzburg",
+      "region": "Alpenraum",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 13.046,
+        "latitude": 47.799,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "Stadtrichter urkundlich fassbar.",
+        "validity": "1120/30",
+        "confidence": "plausibel",
+        "sourceId": "wp-salzburg",
+        "locator": "Textfundstelle bei „1120/30 ist bereits ein Stadtrichter“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Markt-, Münz- und Mautrecht seit 996; ältestes bekanntes Stadtrecht datiert 1287.",
+        "validity": "996 und 1287",
+        "confidence": "plausibel",
+        "sourceId": "wp-salzburg",
+        "locator": "Textfundstelle bei „996 wurde Salzburg durch Kaiser“"
+      },
+      "landmarks": [
+        {
+          "id": "hohensalzburg",
+          "name": "Frühe Anlage der Burg Hohensalzburg",
+          "constructionPeriod": "ab 1077",
+          "confidence": "plausibel",
+          "sourceId": "wp-salzburg",
+          "locator": "Textfundstelle bei „Festung wurde ab dem Jahr 1077“",
+          "reviewStatus": "Ausbaustufen der spätmittelalterlichen Festung später."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Erzbischöfliche Herrschaft, Salzverkehr und Bauphasen der Festung prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "innsbruck",
+      "name": "Innsbruck",
+      "region": "Alpenraum",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 11.394,
+        "latitude": 47.268,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Insprugk",
+        "validity": "1180",
+        "confidence": "plausibel",
+        "sourceId": "wp-innsbruck",
+        "locator": "Textfundstelle bei „Insprugk“"
+      },
+      "existence": {
+        "value": "Der Markt auf dem Südufer ist urkundlich bezeugt.",
+        "validity": "1180",
+        "confidence": "plausibel",
+        "sourceId": "wp-innsbruck",
+        "locator": "Textfundstelle bei „erstmals urkundlich erwähnte“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Albert III. erwarb 1248 den Tiroler Besitz der Andechser; Innsbruck wird in der Ortsdarstellung diesem Übergang zugeordnet.",
+        "validity": "1248–1253",
+        "confidence": "plausibel",
+        "sourceId": "wp-tirol",
+        "locator": "Textfundstelle bei „den Tiroler Besitz der Andechser“",
+        "additionalEvidence": [
+          {
+            "sourceId": "wp-innsbruck",
+            "locator": "Textfundstelle bei „in den Besitz der Grafen von Tirol“"
+          }
+        ]
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Stadtrecht bis 1205, danach 1239 bestätigt und erweitert.",
+        "validity": "1187–1239",
+        "confidence": "plausibel",
+        "sourceId": "wp-innsbruck",
+        "locator": "Textfundstelle bei „1239 wurde das bestehende Stadtrecht“"
+      },
+      "landmarks": [
+        {
+          "id": "innbruecke",
+          "name": "Ältere Innbrücke",
+          "constructionPeriod": "1170er Jahre",
+          "confidence": "plausibel",
+          "sourceId": "wp-innsbruck",
+          "locator": "Textfundstelle bei „über die alte Innbrücke“",
+          "reviewStatus": "Konkrete Rekonstruktion aus dem jüngeren Siegel separat prüfen."
+        },
+        {
+          "id": "goldenes-dachl",
+          "name": "Goldenes Dachl",
+          "constructionPeriod": "1497/98–1500",
+          "confidence": "plausibel",
+          "sourceId": "wp-innsbruck",
+          "locator": "Textfundstelle bei „das Goldene Dachl (1497/98–1500)“",
+          "reviewStatus": "Für 1250 ausgeschlossen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Innbrücke, Andechser und tirolische Ansprüche sowie Stadtrecht prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "brixen",
+      "name": "Brixen",
+      "region": "Alpenraum",
+      "modernNameVariants": [
+        "Bressanone"
+      ],
+      "position": {
+        "longitude": 11.657,
+        "latitude": 46.716,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Prihsna",
+        "validity": "901",
+        "confidence": "plausibel",
+        "sourceId": "wp-brixen",
+        "locator": "Textfundstelle bei „Prihsna“"
+      },
+      "existence": {
+        "value": "Ein bischöflicher Meierhof ist sicher urkundlich belegt.",
+        "validity": "901",
+        "confidence": "plausibel",
+        "sourceId": "wp-brixen",
+        "locator": "Textfundstelle bei „901 als Meierhof“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Brixen war Sitz des Hochstifts; Vogteirechte der Grafen von Tirol getrennt vom bischöflichen Besitz erfassen.",
+        "validity": "Hochmittelalter",
+        "confidence": "plausibel",
+        "sourceId": "wp-brixen",
+        "locator": "Textfundstelle bei „zentrale Stadt des Hochstifts Brixen“",
+        "additionalEvidence": [
+          {
+            "sourceId": "wp-tirol",
+            "locator": "Textfundstelle bei „Vogt von Trient. Ab 1210 war er auch Vogt von Brixen“",
+            "note": "Die Vogtei Alberts III. wird für beide Stifte ausdrücklich genannt. Sie steht neben den weltlichen Rechten der Bischöfe."
+          }
+        ]
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Bischöfliche Herrschaft, Vogteirechte und Brennerkorridor prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "trient",
+      "name": "Trient",
+      "region": "Alpenraum",
+      "modernNameVariants": [
+        "Trento"
+      ],
+      "position": {
+        "longitude": 11.122,
+        "latitude": 46.068,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "Trient ist als Ort der Domweihe bezeugt.",
+        "validity": "1145",
+        "confidence": "plausibel",
+        "sourceId": "wp-trient",
+        "locator": "Textfundstelle bei „1145 geweihten Kathedrale“"
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Fürstbischofssitz mit weltlichen Rechten; Tiroler Vogtei und bischöfliche Rechte trennen.",
+        "validity": "Hochmittelalter",
+        "confidence": "plausibel",
+        "sourceId": "wp-trient",
+        "locator": "Textfundstelle bei „Trient war Sitz der Fürstbischöfe“",
+        "additionalEvidence": [
+          {
+            "sourceId": "wp-tirol",
+            "locator": "Textfundstelle bei „Vogt von Trient. Ab 1210 war er auch Vogt von Brixen“",
+            "note": "Die Vogtei Alberts III. wird für beide Stifte ausdrücklich genannt. Sie steht neben den weltlichen Rechten der Bischöfe."
+          }
+        ]
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "san-vigilio",
+          "name": "Kathedrale San Vigilio",
+          "constructionPeriod": "Weihe eines Vorgängerbaus 1145",
+          "confidence": "plausibel",
+          "sourceId": "wp-trient",
+          "locator": "Textfundstelle bei „1145 geweihten Kathedrale“",
+          "reviewStatus": "Bauabfolge des heutigen Doms um 1250 separat prüfen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Bischöfliche und gräfliche Rechte, Dombauphase und Etschverkehr prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "st-veit-an-der-glan",
+      "name": "St. Veit an der Glan",
+      "region": "Alpenraum",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 14.361,
+        "latitude": 46.768,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "St. Veit ist als Markt fassbar.",
+        "validity": "1199",
+        "confidence": "plausibel",
+        "sourceId": "wp-st-veit-an-der-glan",
+        "locator": "Textfundstelle bei „1199 als forum“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": {
+        "value": "Sitz der Spanheimer Herzöge; Bernhard von Spanheim regierte 1202–1256.",
+        "validity": "1202–1256",
+        "confidence": "plausibel",
+        "sourceId": "wp-st-veit-an-der-glan",
+        "locator": "Textfundstelle bei „Bernhard von Spanheim (1202–1256)“"
+      },
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "pfarrkirche",
+          "name": "Stadtpfarrkirche",
+          "constructionPeriod": "1131 erwähnt",
+          "confidence": "plausibel",
+          "sourceId": "wp-st-veit-an-der-glan",
+          "locator": "Textfundstelle bei „erstmals 1131 urkundlich erwähnt“",
+          "reviewStatus": "Spätgotische und neuzeitliche Baugestalt später."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Herzogliche Residenzfunktion, Stadtentwicklung und Marktprivilegien prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "zuerich",
+      "name": "Zürich",
+      "region": "Schweizer Raum",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 8.542,
+        "latitude": 47.372,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Ziurichi",
+        "validity": "um 700",
+        "confidence": "plausibel",
+        "sourceId": "wp-zuerich",
+        "locator": "Textfundstelle bei „den Ort Ziurichi“"
+      },
+      "existence": {
+        "value": "Der Geograph von Ravenna nennt den Ort.",
+        "validity": "um 700",
+        "confidence": "plausibel",
+        "sourceId": "wp-zuerich",
+        "locator": "Textfundstelle bei „den Ort Ziurichi“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Reichsunmittelbarkeit nach 1218; Stadtherrschaft der Fraumünsteräbtissin mit Reichsfürstenstand seit 1245; ausdrückliche Bestätigung der Freiheit der Bürgerschaft erst 1262.",
+        "validity": "1218–1262",
+        "confidence": "plausibel",
+        "sourceId": "wp-zuerich",
+        "locator": "Textfundstelle bei „Eigentliche Stadtherrin blieb aber“"
+      },
+      "landmarks": [],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Reichsbezug, Rat und Rechte der Fraumünsterabtei separat prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "bern",
+      "name": "Bern",
+      "region": "Schweizer Raum",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 7.452,
+        "latitude": 46.948,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Bern",
+        "validity": "1208",
+        "confidence": "plausibel",
+        "sourceId": "wp-bern",
+        "locator": "Textfundstelle bei „Name der Stadt Bern ist erstmals“"
+      },
+      "existence": {
+        "value": "Bern ist in einer Urkunde bezeugt.",
+        "validity": "1208",
+        "confidence": "plausibel",
+        "sourceId": "wp-bern",
+        "locator": "Textfundstelle bei „Dezember 1208“",
+        "additionalEvidence": [
+          {
+            "sourceId": "ref-bern-unesco",
+            "locator": "Textfundstelle bei „all the stages of its development from the 12th century to the 14th century“"
+          }
+        ]
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Die traditionell auf 1218 datierte Goldene Handfeste ist nur mit Echtheitsprüfung zu verwenden; Reichsfreiheit wurde 1274 bestätigt.",
+        "validity": "1218, 1274",
+        "confidence": "strittig",
+        "sourceId": "wp-bern",
+        "locator": "Textfundstelle bei „bestätigte 1274 Berns Reichsfreiheit“"
+      },
+      "landmarks": [],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Stadtanlage an der Aare und Reichsbeziehungen prüfen. Überlieferung der Goldenen Handfeste kritisch einordnen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "mailand",
+      "name": "Mailand",
+      "region": "Norditalien",
+      "modernNameVariants": [
+        "Milano"
+      ],
+      "position": {
+        "longitude": 9.191,
+        "latitude": 45.464,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Mediolanum",
+        "validity": "antike lateinische Form; Verwendung im Jahr 1250 offen",
+        "confidence": "plausibel",
+        "sourceId": "wp-mailand",
+        "locator": "Textfundstelle bei „lateinischen Bezeichnung Mediolanum“"
+      },
+      "existence": {
+        "value": "Mailand ist als Stadt im Konflikt mit Friedrich I. belegt.",
+        "validity": "1162",
+        "confidence": "plausibel",
+        "sourceId": "wp-mailand",
+        "locator": "Textfundstelle bei „Städte wurde Mailand 1162“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Die Rechte der lombardischen Städte wurden im Konstanzer Frieden geregelt; genaue Ämterverteilung Mailands im Juli 1250 offen.",
+        "validity": "1183",
+        "confidence": "plausibel",
+        "sourceId": "wp-mailand",
+        "locator": "Textfundstelle bei „im Konstanzer Frieden 1183“"
+      },
+      "landmarks": [
+        {
+          "id": "palazzo-della-ragione",
+          "name": "Palazzo della Ragione",
+          "constructionPeriod": "frühes 13. Jahrhundert",
+          "confidence": "plausibel",
+          "sourceId": "wp-mailand",
+          "locator": "Textfundstelle bei „Im frühen 13. Jahrhundert wurde der Palazzo della Ragione“",
+          "reviewStatus": "Spätere Umbauten getrennt behandeln."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Kommunale Ämter, Fraktionen und Handel prüfen. Heutigen Dombau gesondert datieren.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "verona",
+      "name": "Verona",
+      "region": "Norditalien",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 10.994,
+        "latitude": 45.439,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "Der Veroneser Dom wurde geweiht.",
+        "validity": "1187",
+        "confidence": "plausibel",
+        "sourceId": "wp-verona",
+        "locator": "Textfundstelle bei „im Jahre 1187 geweiht“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": {
+        "value": "Die Ezzelini erlangten im frühen 13. Jahrhundert die Macht; Herrschaft Ezzelinos III. endet 1259.",
+        "validity": "frühes 13. Jahrhundert–1259",
+        "confidence": "plausibel",
+        "sourceId": "wp-verona",
+        "locator": "Textfundstelle bei „Nach dem Tod Ezzelinos III. da Romano“"
+      },
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "santa-maria",
+          "name": "Dom Santa Maria Matricolare",
+          "constructionPeriod": "Weihe 1187",
+          "confidence": "plausibel",
+          "sourceId": "wp-verona",
+          "locator": "Textfundstelle bei „Dom Santa Maria Matricolare“",
+          "reviewStatus": "Spätere gotische und neuzeitliche Elemente trennen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Kommunale Ämter und Ezzelinos tatsächliche Kontrolle am Stichtag prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "venedig",
+      "name": "Venedig",
+      "region": "Norditalien",
+      "modernNameVariants": [
+        "Venezia"
+      ],
+      "position": {
+        "longitude": 12.339,
+        "latitude": 45.435,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "In Venedig entstand eine staatliche Schiffswerft.",
+        "validity": "1104",
+        "confidence": "plausibel",
+        "sourceId": "wp-venedig",
+        "locator": "Textfundstelle bei „seit 1104 eine Schiffswerft“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Lagunenstadt mit einem Dogen und historischen kommunalen Institutionen; Ämter und Zuständigkeiten im Juli 1250 sind zu belegen.",
+        "validity": "seit dem Frühmittelalter",
+        "confidence": "plausibel",
+        "sourceId": "wp-venedig",
+        "locator": "Textfundstelle bei „Sie entwickelten eine eigene Herrschaftsstruktur“"
+      },
+      "landmarks": [
+        {
+          "id": "arsenal",
+          "name": "Frühes Arsenal",
+          "constructionPeriod": "ab 1104",
+          "confidence": "plausibel",
+          "sourceId": "wp-venedig",
+          "locator": "Textfundstelle bei „seit 1104 eine Schiffswerft“",
+          "reviewStatus": "Spätere Erweiterungen und heutige Tore gesondert prüfen."
+        }
+      ],
+      "economicProfiles": [
+        {
+          "value": "Seemacht mit überregionalem Handel",
+          "validity": "Aufstieg zur Seemacht seit dem 10. Jahrhundert. Die UNESCO beschreibt Handelsmärkte im Zusammenhang mit der späteren Ausdehnung Venedigs.",
+          "confidence": "belegt",
+          "sourceId": "unesco-venedig-lagune",
+          "locator": "Outstanding Universal Value, Brief synthesis, Absätze 1–3",
+          "reviewStatus": "Mittelalterliches Handelsprofil auf Ebene der Stadt und Lagune. Umfang, einzelne Routen und Waren um 1250 bleiben offen."
+        },
+        {
+          "value": "Byzantinische Handelsprivilegien für venezianische Kaufleute",
+          "validity": "Erwerb im 10. und 11. Jahrhundert laut Überblick des Metropolitan Museum of Art.",
+          "confidence": "belegt",
+          "sourceId": "met-venedig-handel",
+          "locator": "Absatz zu den frühen Verbindungen mit Byzanz und den Handelsprivilegien",
+          "reviewStatus": "Vorgeschichte des Seehandels. Die rechtliche Lage nach 1204 und die Geltung einzelner Privilegien 1250 bleiben offen."
+        }
+      ],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Dogenamt, Kommune und Seehandel prüfen. Bauphasen am Markusplatz unterscheiden.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "breslau",
+      "name": "Breslau",
+      "region": "Östlicher Kartenraum",
+      "modernNameVariants": [
+        "Wrocław"
+      ],
+      "position": {
+        "longitude": 17.033,
+        "latitude": 51.11,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": {
+        "value": "Wortizlava",
+        "validity": "frühes 11. Jahrhundert; Chronik Thietmars von Merseburg",
+        "confidence": "plausibel",
+        "sourceId": "wp-breslau",
+        "locator": "Textfundstelle bei „Wortizlava civitate“"
+      },
+      "existence": {
+        "value": "Breslau ist als vor dem Mongolenangriff bestehender und danach weiter ausgebauter Siedlungskomplex bezeugt.",
+        "validity": "1241",
+        "confidence": "plausibel",
+        "sourceId": "wp-breslau",
+        "locator": "Textfundstelle bei „Breslau 1241 zerstört“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Magdeburger Stadtrecht wird für 1261 genannt; frühere Stadtrechts- und Gründungsstufen sowie der Rechtsraum der Dominsel sind separat zu prüfen.",
+        "validity": "1261",
+        "confidence": "plausibel",
+        "sourceId": "wp-breslau",
+        "locator": "Textfundstelle bei „1261 das Magdeburger Stadtrecht“"
+      },
+      "landmarks": [
+        {
+          "id": "oderburg",
+          "name": "Herzogliche Burg an der Oder",
+          "constructionPeriod": "1163–1200",
+          "confidence": "plausibel",
+          "sourceId": "wp-breslau",
+          "locator": "Textfundstelle bei „1163–1200 wurde die herzogliche Burg“",
+          "reviewStatus": "Standort am Platz der späteren Universität. Baugestalt 1250 offen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Schlesisches Teilfürstentum, Neuordnung nach dem Mongoleneinfall und Datierung des Stadtrechts prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Die angeführte Form ist nur für den bezeichneten Beleg zu verwenden; Schreibweise am Stichtag offen.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "krakau",
+      "name": "Krakau",
+      "region": "Östlicher Kartenraum",
+      "modernNameVariants": [
+        "Kraków"
+      ],
+      "position": {
+        "longitude": 19.938,
+        "latitude": 50.061,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "Der Mongolenüberfall und überlebende ältere Siedlungskerne sind belegt.",
+        "validity": "1241",
+        "confidence": "plausibel",
+        "sourceId": "wp-krakau",
+        "locator": "Textfundstelle bei „Wawelburg und der Stadtteil Okół“"
+      },
+      "validity": null,
+      "legalClaim": null,
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": {
+        "value": "Neugründung nach Magdeburger Recht erst 1257; das dazugehörige Platz- und Straßennetz nicht für 1250 verwenden.",
+        "validity": "1257",
+        "confidence": "plausibel",
+        "sourceId": "wp-krakau",
+        "locator": "Textfundstelle bei „1257 wurde Krakau von Herzog Boleslaus“"
+      },
+      "landmarks": [
+        {
+          "id": "wawel",
+          "name": "Wawelburg",
+          "constructionPeriod": "vor dem Mongolenangriff 1241 vorhanden",
+          "confidence": "plausibel",
+          "sourceId": "wp-krakau",
+          "locator": "Textfundstelle bei „Wawelburg und der Stadtteil Okół“",
+          "reviewStatus": "Rekonstruktion der Baugestalt gesondert prüfen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Herrschaft in Kleinpolen und Siedlungskerne vor der späteren Stadtlokation unterscheiden.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    },
+    {
+      "id": "buda",
+      "name": "Buda",
+      "region": "Östlicher Kartenraum",
+      "modernNameVariants": [],
+      "position": {
+        "longitude": 19.039,
+        "latitude": 47.497,
+        "confidence": "plausibel",
+        "sourceId": "draft-map-anchors"
+      },
+      "asOf": "1250-07-01",
+      "reviewStatus": "entwurf",
+      "historicalName": null,
+      "existence": {
+        "value": "Nach dem Mongoleneinfall ordnete Béla IV. den Burgenbau am späteren Budaer Burgberg an; Ausbaugrad 1250 offen.",
+        "validity": "1243",
+        "confidence": "plausibel",
+        "sourceId": "wp-buda",
+        "locator": "Textfundstelle bei „Anordnung aus dem Jahre 1243“",
+        "additionalEvidence": [
+          {
+            "sourceId": "ref-budapest-unesco",
+            "locator": "Textfundstelle bei „Buda on the spur on the right bank“",
+            "note": "Der Überblick bestätigt die Standorttrennung und den Burgbau nach der Verwüstung Pests 1241–1242, ohne ein Baujahr festzulegen."
+          }
+        ]
+      },
+      "validity": null,
+      "legalClaim": {
+        "value": "Königliche Initiative Bélas IV. beim Ausbau des Burgbergs; verschiedene Rechts- und Siedlungsräume von Buda, Óbuda und Pest getrennt prüfen.",
+        "validity": "ab 1243",
+        "confidence": "plausibel",
+        "sourceId": "wp-buda",
+        "locator": "Textfundstelle bei „Anordnung aus dem Jahre 1243“"
+      },
+      "effectiveControl": null,
+      "overlordship": null,
+      "legalStatus": null,
+      "landmarks": [
+        {
+          "id": "burgberg",
+          "name": "Frühe Anlage am Burgberg Buda",
+          "constructionPeriod": "Auftrag 1243",
+          "confidence": "plausibel",
+          "sourceId": "wp-buda",
+          "locator": "Textfundstelle bei „Bau der Burg von Buda“",
+          "reviewStatus": "Baufortschritt zum Stichtag offen."
+        }
+      ],
+      "economicProfiles": [],
+      "planningSourceId": "kronland-planning",
+      "researchQuestion": "Burgberg, Óbuda und Pest zeitlich und räumlich unterscheiden. Wiederaufbau unter Béla IV. prüfen.",
+      "researchEditor": "A01",
+      "researchGaps": {
+        "stichtag": "Datierte Belege sind zeitlich begrenzt. Lokale Zuständigkeiten sowie tatsächliche Kontrolle am 1. Juli 1250 bleiben zu bestätigen.",
+        "name": "Historische Form am Stichtag ungeprüft; die Kartenbeschriftung ist ein moderner Arbeitsname.",
+        "baugestalt": "Darstellungsfreigabe erfordert einen phasengenauen Bau- und Standortabgleich."
+      }
+    }
+  ]
+}

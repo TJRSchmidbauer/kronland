@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Kronland</title>
+    <link rel="icon" href="./seal192.png" />
+    <link rel="stylesheet" href="/src/app/style.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <header>
+      <strong>♛　Kronland</strong><span>Donaugebiet　·　1250</span
+      ><small>Testkarte · historisch ungeprüft</small
+      ><button disabled id="pause">Pause</button>
+    </header>
+    <section aria-label="Kartenblatt und Licht">
+      <button disabled id="atlas">Atlas · 49 Orte</button>
+      <select id="place" aria-label="Ort auswählen" hidden></select>
+      <button
+        disabled
+        hidden
+        id="corridors"
+        aria-controls="corridor-panel"
+        aria-expanded="false"
+      >
+        Wege
+      </button>
+      <button disabled id="season" aria-pressed="false">Herbst</button>
+      <button disabled id="night" aria-pressed="false">Nacht</button>
+    </section>
+    <div id="corridor-panel" class="map-panel" hidden>
+      <label for="corridor-picker">Verkehrsverbindungen</label>
+      <select id="corridor-picker"></select>
+      <p class="route-key">
+        <span class="route-land">Landkorridor</span
+        ><span class="route-water">Flussraum</span>
+      </p>
+      <p>Linien schematisch · Verlauf um 1250 offen</p>
+      <p data-corridor-note></p>
+      <ul data-corridor-source></ul>
+    </div>
+    <div id="lost" hidden role="alert">
+      Grafik unterbrochen. <button id="restart">Karte neu laden</button>
+    </div>
+    <button
+      id="overview"
+      disabled
+      hidden
+      aria-label="Minikarte · Kartenausschnitt zentrieren"
+    ></button>
+    <nav>
+      <button disabled id="minus" aria-label="Verkleinern">−</button
+      ><button disabled id="plus" aria-label="Vergrößern">+</button>
+    </nav>
+    <footer>
+      <button disabled id="mode">Politische Ansicht</button
+      ><button disabled id="motion">Bewegung reduzieren</button
+      ><small id="offline">Nur online</small>
+    </footer>
+    <aside hidden>
+      <button disabled aria-label="Schließen">×</button
+      ><small>ORTSDOSSIER · ENTWURF</small>
+      <h2></h2>
+      <p></p>
+      <div id="evidence"></div>
+      <div id="history-evidence" hidden></div>
+      <small>Offene Forschungsfrage</small>
+      <p></p>
+    </aside>
+    <div id="portrait">Für die Karte bitte ins Querformat drehen.</div>
+    <script type="module" src="/src/app/main.ts"></script>
+  </body>
+</html>
