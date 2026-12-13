@@ -1,0 +1,35 @@
+// A previous worker may still be serving an older application during an update.
+export async function offlineStatus() {
+  const workers = navigator.serviceWorker;
+  const registration = await workers.register("./sw.js");
+  await workers.ready;
+  if (!workers.controller) {
+    await new Promise<void>((resolve) =>
+      workers.addEventListener("controllerchange", () => resolve(), {
+        once: true,
+      }),
+    );
+  }
+  if (registration.waiting || registration.installing)
+    return "Aktualisierung ausstehend";
+  const script = document.querySelector<HTMLScriptElement>(
+    "script[type=module]",
+  )!;
+  const files = [
+    "index.html",
+    script.src,
+    "terrain/donau.webp",
+    ...["large", "medium", "small", "castle", "army", "village"].map(
+      (id) => "assets/" + id + ".png",
+    ),
+    ...Array.from(document.styleSheets, (s) => s.href).filter(
+      (url): url is string => !!url,
+    ),
+  ];
+  const entries = await Promise.all(
+    files.map((file) => caches.match(file, { ignoreSearch: true })),
+  );
+  return entries.every((entry) => entry?.ok)
+    ? "Offline bereit"
+    : "Cache unvollständig";
+}

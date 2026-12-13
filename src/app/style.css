@@ -1,10 +1,120 @@
+:root {
+  color: #eee2c8;
+  font: 16px system-ui;
+  --gold: #c0a16b;
+  --panel: #222622f7;
+}
 body {
   margin: 0;
-  background: #d8c9a6;
-  color: #262925;
-  font-family: system-ui, sans-serif;
+  overflow: hidden;
+  background: #262925;
 }
-
 canvas {
   display: block;
+  touch-action: none;
+}
+header,
+footer,
+nav,
+aside {
+  position: fixed;
+  display: flex;
+  align-items: center;
+  background: var(--panel);
+  border: 1px solid var(--gold);
+  box-shadow: 0 3px 14px #20170d66;
+  border-radius: 4px;
+}
+header {
+  inset: 0 0 auto;
+  justify-content: space-between;
+  padding: env(safe-area-inset-top) max(16px, env(safe-area-inset-right)) 0
+    max(16px, env(safe-area-inset-left));
+  border-width: 0 0 2px;
+}
+strong,
+h2 {
+  font:
+    small-caps bold 25px Georgia,
+    serif;
+  color: #e4c589;
+  letter-spacing: 2px;
+}
+span {
+  font:
+    18px Georgia,
+    serif;
+}
+small {
+  font-size: 13px;
+  color: #dfc899;
+}
+button {
+  color: inherit;
+  background: transparent;
+  border: 0;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0 14px;
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+button:active,
+button:focus-visible,
+button[aria-pressed="true"] {
+  background: #783e36;
+  outline: 2px solid #f5d490;
+}
+nav,
+footer {
+  bottom: max(18px, env(safe-area-inset-bottom));
+}
+nav {
+  right: max(18px, env(safe-area-inset-right));
+  font-size: 26px;
+}
+footer {
+  left: max(18px, env(safe-area-inset-left));
+}
+footer small {
+  padding: 0 16px;
+}
+button + button {
+  border-left: 1px solid #c0a16b88;
+}
+aside {
+  display: block;
+  right: 18px;
+  top: 66px;
+  width: min(310px, 40vw);
+  padding: 20px;
+  max-height: calc(100dvh - 200px);
+  overflow: auto;
+}
+aside button {
+  float: right;
+  font-size: 26px;
+}
+[hidden],
+#portrait {
+  display: none;
+}
+@media (max-width: 850px) {
+  span {
+    display: none;
+  }
+  footer {
+    font-size: 13px;
+  }
+}
+@media (orientation: portrait) {
+  #portrait {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: #262925;
+    text-align: center;
+  }
 }

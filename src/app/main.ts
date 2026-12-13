@@ -1,9 +1,114 @@
-import { startApp } from './bootstrap'
+import { offlineStatus } from "../persistence/offline";
+import { startApp } from "./bootstrap";
+import { camera } from "../input/camera";
+import { world } from "../render/world";
 
-const mount = document.getElementById('app')
-if (!mount) throw new Error('Das App-Element fehlt.')
+const get = (selector: string) =>
+  document.querySelector<HTMLElement>(selector)!;
+const mount = get("#app");
 
-void startApp(mount).catch((error: unknown) => {
-  mount.textContent = 'Kronland konnte die Grafik nicht starten. WebGL muss verfügbar sein.'
-  console.error(error)
-})
+async function start() {
+  const app = await startApp(mount);
+  const map = await world();
+  app.stage.addChild(map.layer);
+  let paused = false,
+    seconds = 0;
+  function invalidate() {
+    if (paused) app.render();
+  }
+  const panel = get("aside");
+  function select(x: number, y: number) {
+    const town = map.select(x, y);
+    invalidate();
+    panel.hidden = !town;
+    if (!town) return;
+    const target = map.positionOf(town.id);
+    const bottom = map.layer.y + (target.y + target.width * 0.34 + 35) * map.layer.scale.y;
+    if (bottom > window.innerHeight - 80)
+      view.center(target.x + window.innerWidth * 0.13 / map.layer.scale.x, target.y);
+    get("h2").textContent = town.name;
+    get("aside p").textContent =
+      town.region + " · Lage und Stadtbild schematisch. Herrschaft ungeprüft.";
+    get("aside p:last-child").textContent = town.researchQuestion;
+  }
+  const view = camera(
+    app.canvas,
+    (x, y, scale) => {
+      map.layer.position.set(x, y);
+      map.layer.scale.set(scale);
+      invalidate();
+    },
+    select,
+  );
+  get("aside button").onclick = () => select(-1, -1);
+  get("#plus").onclick = () => view.zoom(1.35);
+  get("#minus").onclick = () => view.zoom(1 / 1.35);
+  get("#mode").onclick = () => {
+    map.politics.visible = !map.politics.visible;
+    invalidate();
+    get("#mode").textContent = map.politics.visible
+      ? "Testgebiete · zur Landschaft"
+      : "Politische Ansicht";
+  };
+  function pause(value: boolean) {
+    paused = value;
+    if (value) app.stop();
+    else app.start();
+    get("#pause").textContent = value ? "Weiter" : "Pause";
+  }
+  get("#pause").onclick = () => pause(!paused);
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) pause(true);
+  });
+  let reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  try {
+    const saved = localStorage.getItem("motion.v1");
+    if (saved !== null) reduced = saved === "true";
+  } catch {
+    /* optional */
+  }
+  function applyMotion() {
+    get("#motion").setAttribute("aria-pressed", String(reduced));
+    app.ticker.maxFPS = reduced ? 30 : 60;
+    map.animate(seconds, reduced);
+    invalidate();
+  }
+  applyMotion();
+  get("#motion").onclick = () => {
+    reduced = !reduced;
+    applyMotion();
+    try {
+      localStorage.setItem("motion.v1", String(reduced));
+    } catch {
+      /* optional */
+    }
+  };
+  app.ticker.add((t) => {
+    if (paused) return;
+    seconds += t.deltaMS / 1000;
+    map.animate(seconds, reduced);
+    invalidate();
+  });
+  document
+    .querySelectorAll("button")
+    .forEach((button) => (button.disabled = false));
+  if (import.meta.env.PROD && "serviceWorker" in navigator) {
+    const status = get("#offline");
+    status.textContent = "Offline-Prüfung läuft";
+    const timeout = window.setTimeout(() => {
+      status.textContent = "Offline-Status ungeklärt";
+    }, 30000);
+    try {
+      status.textContent = await offlineStatus();
+    } catch {
+      status.textContent = "Offline nicht verfügbar";
+    } finally {
+      clearTimeout(timeout);
+    }
+  }
+}
+void start().catch((error) => {
+  mount.textContent =
+    "Karte konnte nicht geladen werden. Bitte WebGL und lokale Ressourcen prüfen.";
+  console.error(error);
+});

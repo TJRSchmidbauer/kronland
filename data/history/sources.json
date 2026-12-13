@@ -23,10 +23,10 @@
       "id": "unesco-regensburg",
       "title": "Old town of Regensburg with Stadtamhof",
       "location": "https://whc.unesco.org/en/list/1155/",
-      "locator": "Outstanding Universal Value, Brief synthesis und Kriterien",
-      "accessedOn": null,
-      "reviewStatus": "externer Recherchehinweis, Abruf gescheitert",
-      "rights": "Nutzungsbedingungen und Bildrechte offen. Nur Referenzlink erfasst."
+      "locator": "Outstanding Universal Value, Brief synthesis Absätze 1–2 und Kriterien (ii), (iv)",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Quelle gelesen, Aussagen zum Ortskern, zur Brücke und zum Handel abgeglichen",
+      "rights": "UNESCO kennzeichnet die separate Kurzbeschreibung als CC BY-SA 3.0 IGO. Nutzungsrechte am Abschnitt Outstanding Universal Value und an Abbildungen bleiben offen. Nur Referenz und eigene Zusammenfassung erfasst."
     },
     {
       "id": "regesta-imperii",
@@ -45,6 +45,15 @@
       "accessedOn": null,
       "reviewStatus": "externer Recherchehinweis",
       "rights": "Lizenz je Beitrag und Medium prüfen. Nur Referenzlink erfasst."
+    },
+    {
+      "id": "bistum-regensburg-dombau",
+      "title": "Bistum Regensburg: Der Bau",
+      "location": "https://bistum-regensburg.de/bistum/dom-st-peter/der-bau",
+      "locator": "Baugeschichte des Regensburger Doms, erster Absatz",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Quelle gelesen, Vorgängerbau und gotischen Neubau zeitlich abgeglichen",
+      "rights": "Rechte an Text und Abbildungen offen. Nur Referenz und eigene Zusammenfassung erfasst."
     }
   ]
 }

@@ -1,14 +1,44 @@
 <!doctype html>
 <html lang="de">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
     <title>Kronland</title>
-    <link rel="stylesheet" href="/src/app/style.css">
+    <link rel="icon" href="./seal192.png" />
+    <link rel="stylesheet" href="/src/app/style.css" />
   </head>
   <body>
     <div id="app"></div>
+    <header>
+      <strong>♛　Kronland</strong><span>Donaugebiet　·　1250</span
+      ><small>Testkarte · historisch ungeprüft</small
+      ><button disabled id="pause">Pause</button>
+    </header>
+    <nav>
+      <button disabled id="minus" aria-label="Verkleinern">−</button
+      ><button disabled id="plus" aria-label="Vergrößern">+</button>
+    </nav>
+    <footer>
+      <button disabled id="mode">Politische Ansicht</button
+      ><button disabled id="motion">Bewegung reduzieren</button
+      ><small id="offline">Nur online</small>
+    </footer>
+    <aside hidden>
+      <button disabled aria-label="Schließen">×</button
+      ><small>ORTSDOSSIER · ENTWURF</small>
+      <h2></h2>
+      <p></p>
+      <small>Offene Forschungsfrage</small>
+      <p></p>
+    </aside>
+    <div id="portrait">Für die Karte bitte ins Querformat drehen.</div>
     <script type="module" src="/src/app/main.ts"></script>
   </body>
 </html>

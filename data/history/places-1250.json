@@ -167,14 +167,48 @@
       "asOf": "1250-07-01",
       "reviewStatus": "entwurf",
       "historicalName": null,
-      "existence": null,
+      "existence": {
+        "value": "Mittelalterliche Siedlung am Südufer der Donau",
+        "validity": "Quelle behandelt den historischen Stadtkern und seine Bebauung im 11.–13. Jahrhundert.",
+        "confidence": "belegt",
+        "sourceId": "unesco-regensburg",
+        "locator": "Outstanding Universal Value, Brief synthesis Absätze 1–2"
+      },
       "validity": null,
       "legalClaim": null,
       "effectiveControl": null,
       "overlordship": null,
       "legalStatus": null,
-      "landmarks": [],
-      "economicProfiles": [],
+      "landmarks": [
+        {
+          "id": "steinerne-bruecke",
+          "name": "Steinerne Brücke",
+          "constructionPeriod": "12. Jahrhundert",
+          "confidence": "belegt",
+          "sourceId": "unesco-regensburg",
+          "locator": "Outstanding Universal Value, Brief synthesis Absatz 2",
+          "reviewStatus": "Bauzeit auf Jahrhundertebene belegt. Baugestalt am Stichtag offen."
+        },
+        {
+          "id": "vorgaengerdom-st-peter",
+          "name": "Vorgängerdom St. Peter",
+          "constructionPeriod": "Spätes 8. oder frühes 9. Jahrhundert, Erweiterung Anfang des 11. Jahrhunderts",
+          "confidence": "belegt",
+          "sourceId": "bistum-regensburg-dombau",
+          "locator": "Baugeschichte des Regensburger Doms, erster Absatz",
+          "reviewStatus": "Bauphasen belegt. Darstellung 1250 braucht weitere Prüfung. Heutiger gotischer Neubau ab 1275/76."
+        }
+      ],
+      "economicProfiles": [
+        {
+          "value": "Fernhandelszentrum",
+          "validity": "Mittelalter; die Quelle hebt die Entwicklung des Handels vom 11. bis 14. Jahrhundert hervor.",
+          "confidence": "belegt",
+          "sourceId": "unesco-regensburg",
+          "locator": "Outstanding Universal Value, Kriterien (ii), (iv)",
+          "reviewStatus": "Allgemeines Profil belegt. Waren, Mengen und einzelne Routen zum Stichtag offen."
+        }
+      ],
       "planningSourceId": "kronland-planning",
       "researchQuestion": "Städtische, bischöfliche und herzogliche Zuständigkeiten sowie das kaiserliche Privileg von 1245 getrennt prüfen."
     },
