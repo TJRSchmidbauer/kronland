@@ -54,6 +54,528 @@
       "accessedOn": "2026-12-13",
       "reviewStatus": "Quelle gelesen, Vorgängerbau und gotischen Neubau zeitlich abgeglichen",
       "rights": "Rechte an Text und Abbildungen offen. Nur Referenz und eigene Zusammenfassung erfasst."
+    },
+    {
+      "id": "wp-muenchen",
+      "title": "Deutschsprachige Wikipedia: München",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272843523",
+      "locator": "Textfundstelle bei „apud Munichen“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-landshut",
+      "title": "Deutschsprachige Wikipedia: Landshut",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272632011",
+      "locator": "Textfundstelle bei „castrum et oppidum“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-straubing",
+      "title": "Deutschsprachige Wikipedia: Straubing",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272464526",
+      "locator": "Textfundstelle bei „Gründung der Straubinger Neustadt“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-cham",
+      "title": "Deutschsprachige Wikipedia: Cham",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272786180",
+      "locator": "Textfundstelle bei „ecclesia in novo foro chambe“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-kelheim",
+      "title": "Deutschsprachige Wikipedia: Kelheim",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272981522",
+      "locator": "Textfundstelle bei „Stadtrechte wurden Kelheim“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "ref-kelheim-town",
+      "title": "Stadt Kelheim: Stadtgeschichte",
+      "location": "https://www.kelheim.de/stadtgeschichte/",
+      "locator": "Absatz zu den ersten Nennungen und zur Burg",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Institutionelle Darstellung eingesehen.",
+      "rights": "Nur Referenz und Fakten in eigener Formulierung erfasst. Rechte an Originaltext und Medien separat prüfen."
+    },
+    {
+      "id": "wp-burghausen",
+      "title": "Deutschsprachige Wikipedia: Burghausen",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272090120",
+      "locator": "Textfundstelle bei „älteste bis heute überlieferte Erwähnung“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-regensburg",
+      "title": "Deutschsprachige Wikipedia: Regensburg",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272946336",
+      "locator": "Textfundstelle bei „10. November 1245“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-passau",
+      "title": "Deutschsprachige Wikipedia: Passau",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272334126",
+      "locator": "Textfundstelle bei „November 1203“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-nuernberg",
+      "title": "Deutschsprachige Wikipedia: Nürnberg",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272334987",
+      "locator": "Textfundstelle bei „Sigena-Urkunde“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-bamberg",
+      "title": "Deutschsprachige Wikipedia: Bamberg",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=273006159",
+      "locator": "Textfundstelle bei „1208 wurde König Philipp“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-wuerzburg",
+      "title": "Deutschsprachige Wikipedia: Würzburg",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272570493",
+      "locator": "Textfundstelle bei „17. Juni 1156“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-rothenburg",
+      "title": "Deutschsprachige Wikipedia: Rothenburg",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272336309",
+      "locator": "Textfundstelle bei „Im Jahr 1172 erhielt sie Stadtrechte“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-ansbach",
+      "title": "Deutschsprachige Wikipedia: Ansbach",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272218002",
+      "locator": "Textfundstelle bei „1221 wurde der Ort das erste Mal als Stadt erwähnt“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-augsburg",
+      "title": "Deutschsprachige Wikipedia: Augsburg",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272696701",
+      "locator": "Textfundstelle bei „erhielt Augsburg durch Kaiser Friedrich Barbarossa“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-ulm",
+      "title": "Deutschsprachige Wikipedia: Ulm",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272906002",
+      "locator": "Textfundstelle bei „Winter 1246“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-konstanz",
+      "title": "Deutschsprachige Wikipedia: Konstanz",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272891658",
+      "locator": "Textfundstelle bei „erste sicher überlieferte Erwähnung des Ortsnamens“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-ravensburg",
+      "title": "Deutschsprachige Wikipedia: Ravensburg",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272936991",
+      "locator": "Textfundstelle bei „Urkundlich wurde Ravensburg erstmals 1088 erwähnt“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-mainz",
+      "title": "Deutschsprachige Wikipedia: Mainz",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=271460566",
+      "locator": "Textfundstelle bei „Gewährung der Stadtfreiheit“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-worms",
+      "title": "Deutschsprachige Wikipedia: Worms",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272964432",
+      "locator": "Textfundstelle bei „Wormser Konkordat geschlossen“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-speyer",
+      "title": "Deutschsprachige Wikipedia: Speyer",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272716175",
+      "locator": "Textfundstelle bei „im Jahre 1111 der Stadt umfassende Privilegien“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-heidelberg",
+      "title": "Deutschsprachige Wikipedia: Heidelberg",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272941858",
+      "locator": "Textfundstelle bei „Erwähnung Heidelbergs stammt aus dem Jahr 1196“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-erfurt",
+      "title": "Deutschsprachige Wikipedia: Erfurt",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=273001994",
+      "locator": "Textfundstelle bei „1184 kam es zum Erfurter“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-eisenach",
+      "title": "Deutschsprachige Wikipedia: Eisenach",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272061137",
+      "locator": "Textfundstelle bei „als landgräfliche Civitas“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-meissen",
+      "title": "Deutschsprachige Wikipedia: Meißen",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=271992427",
+      "locator": "Textfundstelle bei „gründete 1205 das Augustiner-Chorherrenstift“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-leipzig",
+      "title": "Deutschsprachige Wikipedia: Leipzig",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272938134",
+      "locator": "Textfundstelle bei „urbs Libzi“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-prag",
+      "title": "Deutschsprachige Wikipedia: Prag",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272940618",
+      "locator": "Textfundstelle bei „Um 1230 wurde die seit der Frühgeschichte“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-eger",
+      "title": "Deutschsprachige Wikipedia: Eger",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=271859282",
+      "locator": "Textfundstelle bei „als Egire erwähnt“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "ref-cheb-castle",
+      "title": "Burg Eger: Stadtbetrieb und Denkmalpräsentation",
+      "location": "https://www.hrad-cheb.cz/de/",
+      "locator": "Geschichte der Egerer Burg",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Institutionelle Darstellung eingesehen.",
+      "rights": "Nur Referenz und Fakten in eigener Formulierung erfasst. Rechte an Originaltext und Medien separat prüfen."
+    },
+    {
+      "id": "wp-alt-pilsen",
+      "title": "Deutschsprachige Wikipedia: Alt-Pilsen",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=271673042",
+      "locator": "Textfundstelle bei „proelium ad Pilisin“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "ref-plzen-town",
+      "title": "Stadt Starý Plzenec: Počátky",
+      "location": "https://www.staryplzenec.cz/volny-cas/mesto/historie-mesta/pocatky/",
+      "locator": "Absatz zu Děpolt III. und Wenzel I.",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Institutionelle Darstellung eingesehen.",
+      "rights": "Nur Referenz und Fakten in eigener Formulierung erfasst. Rechte an Originaltext und Medien separat prüfen."
+    },
+    {
+      "id": "wp-leitmeritz",
+      "title": "Deutschsprachige Wikipedia: Leitmeritz",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=269720792",
+      "locator": "Textfundstelle bei „Um 1225 wurde die Stadt formell gegründet“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-bruenn",
+      "title": "Deutschsprachige Wikipedia: Brünn",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272934245",
+      "locator": "Textfundstelle bei „1091 fand zum ersten Mal“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-olmuetz",
+      "title": "Deutschsprachige Wikipedia: Olmütz",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=271883851",
+      "locator": "Textfundstelle bei „1248 wurde Olomouc erstmals“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-znaim",
+      "title": "Deutschsprachige Wikipedia: Znaim",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=268569199",
+      "locator": "Textfundstelle bei „Im Jahr 1226 wurde Znaim“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-wien",
+      "title": "Deutschsprachige Wikipedia: Wien",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272994286",
+      "locator": "Textfundstelle bei „Stadtrechtsverleihung 1221“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "ref-wien-geschichte",
+      "title": "Wien Geschichte Wiki: Interregnum",
+      "location": "https://www.geschichtewiki.wien.gv.at/Interregnum",
+      "locator": "Herzogtum Österreich, erster Absatz",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Institutionelle Darstellung eingesehen.",
+      "rights": "Nur Referenz und Fakten in eigener Formulierung erfasst. Rechte an Originaltext und Medien separat prüfen."
+    },
+    {
+      "id": "ref-vienna-st-stephen",
+      "title": "Wien Geschichte Wiki: Stephansdom",
+      "location": "https://www.geschichtewiki.wien.gv.at/Stephansdom",
+      "locator": "Baugeschichte, romanische Kirche und Neubau",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Institutionelle Darstellung eingesehen.",
+      "rights": "Nur Referenz und Fakten in eigener Formulierung erfasst. Rechte an Originaltext und Medien separat prüfen."
+    },
+    {
+      "id": "wp-linz",
+      "title": "Deutschsprachige Wikipedia: Linz",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272990027",
+      "locator": "Textfundstelle bei „1207 planmäßig angelegt“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-krems",
+      "title": "Deutschsprachige Wikipedia: Krems",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272313885",
+      "locator": "Textfundstelle bei „1014 wurde die Pfarre Krems“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-graz",
+      "title": "Deutschsprachige Wikipedia: Graz",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272819983",
+      "locator": "Textfundstelle bei „gesicherte Erwähnung von Graz“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-austria",
+      "title": "Deutschsprachige Wikipedia: Herzogtum Österreich",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=270576095",
+      "locator": "Absatz zur steirischen Erbfolge",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-salzburg",
+      "title": "Deutschsprachige Wikipedia: Salzburg",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272990124",
+      "locator": "Textfundstelle bei „1120/30 ist bereits ein Stadtrichter“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-innsbruck",
+      "title": "Deutschsprachige Wikipedia: Innsbruck",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272990295",
+      "locator": "Textfundstelle bei „erstmals urkundlich erwähnte“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-tirol",
+      "title": "Deutschsprachige Wikipedia: Albert III. von Tirol",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=261111491",
+      "locator": "Einleitung und Leben",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-brixen",
+      "title": "Deutschsprachige Wikipedia: Brixen",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=271552276",
+      "locator": "Textfundstelle bei „901 als Meierhof“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-trient",
+      "title": "Deutschsprachige Wikipedia: Trient",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=265776896",
+      "locator": "Textfundstelle bei „1145 geweihten Kathedrale“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-st-veit-an-der-glan",
+      "title": "Deutschsprachige Wikipedia: St. Veit an der Glan",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272306359",
+      "locator": "Textfundstelle bei „1199 als forum“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-zuerich",
+      "title": "Deutschsprachige Wikipedia: Zürich",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272657110",
+      "locator": "Textfundstelle bei „den Ort Ziurichi“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-bern",
+      "title": "Deutschsprachige Wikipedia: Bern",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272657263",
+      "locator": "Textfundstelle bei „Dezember 1208“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "ref-bern-unesco",
+      "title": "UNESCO World Heritage Centre: Old City of Berne",
+      "location": "https://whc.unesco.org/en/list/267/",
+      "locator": "Outstanding Universal Value, Brief synthesis / Integrity",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Institutionelle Darstellung eingesehen.",
+      "rights": "Nur Referenz und Fakten in eigener Formulierung erfasst. Rechte an Originaltext und Medien separat prüfen."
+    },
+    {
+      "id": "wp-mailand",
+      "title": "Deutschsprachige Wikipedia: Mailand",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=271962399",
+      "locator": "Textfundstelle bei „Städte wurde Mailand 1162“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-verona",
+      "title": "Deutschsprachige Wikipedia: Verona",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272009280",
+      "locator": "Textfundstelle bei „im Jahre 1187 geweiht“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-venedig",
+      "title": "Deutschsprachige Wikipedia: Venedig",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272134132",
+      "locator": "Textfundstelle bei „seit 1104 eine Schiffswerft“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-breslau",
+      "title": "Deutschsprachige Wikipedia: Breslau",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272819329",
+      "locator": "Textfundstelle bei „Breslau 1241 zerstört“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-krakau",
+      "title": "Deutschsprachige Wikipedia: Krakau",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=272815691",
+      "locator": "Textfundstelle bei „Wawelburg und der Stadtteil Okół“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "wp-buda",
+      "title": "Deutschsprachige Wikipedia: Buda",
+      "location": "https://de.wikipedia.org/w/index.php?oldid=260276977",
+      "locator": "Textfundstelle bei „Anordnung aus dem Jahre 1243“",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Sekundärdarstellung eingesehen; Quellennachweise bei Bedarf vertiefen.",
+      "rights": "Wikipedia-Artikeltext laut Wikimedia-Nutzungsbedingungen unter CC BY-SA 4.0, sofern nicht anders angegeben; Grafiken separat. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "ref-budapest-unesco",
+      "title": "UNESCO World Heritage Centre: Budapest",
+      "location": "https://whc.unesco.org/en/list/400/",
+      "locator": "Outstanding Universal Value, Brief synthesis",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Institutionelle Darstellung eingesehen.",
+      "rights": "Nur Referenz und Fakten in eigener Formulierung erfasst. Rechte an Originaltext und Medien separat prüfen."
     }
   ]
 }
