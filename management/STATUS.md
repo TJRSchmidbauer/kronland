@@ -13,3 +13,6 @@ Die fünf überarbeiteten Dossiers betreffen Erfurt, Meißen, München, Krems un
 
 ## Verkehrsverbindungen
 Drei quellenbasierte Verbindungen sind als eigene Ebene zuschaltbar. Die Linien zeigen schematische Verkehrsräume. Bei Rhein und Brenner fehlen für die vorgesehenen Strecken noch ausreichende ortsbezogene Belege zum Stichtag. Das Netz bleibt in Arbeit. [Recherche](../research/verkehrsbelege.md) · [Prüfprotokoll](../reports/qa/verkehrswege/README.md)
+
+## Fuhrwerk auf dem Donaublatt
+Das Fuhrwerk folgt einer illustrierten Straße und reagiert auf Pause und „Bewegung reduzieren“. Die PNG-Datei liegt im Offline-Cache und ist mit Pillow reproduzierbar. [Prüfprotokoll](../reports/qa/fuhrwerk/README.md)

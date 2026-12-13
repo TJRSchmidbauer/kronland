@@ -35,6 +35,7 @@ export async function offlineStatus() {
       "small",
       "castle",
       "army",
+      "wagon",
       "village",
       "forest",
       "mountain",

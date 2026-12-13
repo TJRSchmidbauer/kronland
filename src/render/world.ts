@@ -6,6 +6,7 @@ import {
   Text,
   type Texture,
 } from "pixi.js";
+import { wagonPosition } from "./animation/wagon";
 import history from "../../data/history/places-1250.json";
 
 // Illustration coordinates only, independent of geographic anchors.
@@ -59,6 +60,9 @@ export async function world() {
     label.position.set(x, y + width * 0.34 + 14);
     layer.addChild(label);
   }
+  const wagon = layer.addChild(await sprite("assets/wagon.png", 0, 0, 84));
+  wagon.anchor.set(0.5, 0.8);
+  const wagonScale = wagon.scale.x;
   const water = layer.addChild(new Graphics());
   for (const [x, y] of [
     [359, 530],
@@ -105,7 +109,12 @@ export async function world() {
       return history.places.find((p) => p.id === t?.id);
     },
     animate(seconds: number, reduced: boolean) {
-      smoke.visible = water.visible = !reduced;
+      smoke.visible = water.visible = wagon.visible = !reduced;
+      if (wagon.visible) {
+        const { x, y, forward } = wagonPosition(seconds);
+        wagon.position.set(x, y);
+        wagon.scale.x = forward ? wagonScale : -wagonScale;
+      }
       army.x = 464 + 96 * Math.sin(seconds * 0.18);
       army.y =
         301 +
