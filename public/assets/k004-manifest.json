@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "period": "Central Europe circa 1250, generic stylistic studies",
+  "detailLevel": "regional",
+  "light": "upper left",
+  "anchor": "texture center",
+  "provenance": "Original Kronland artwork with no imported art or models.",
+  "rights": "Project licensing pending owner decision.",
+  "assets": [
+    {
+      "id": "forest",
+      "url": "./assets/forest.png",
+      "source": "art/k004/plates.py",
+      "logicalBounds": [
+        0,
+        0,
+        480,
+        258
+      ],
+      "alphaBounds": [
+        6,
+        6,
+        474,
+        252
+      ],
+      "anchorPixels": [
+        240.0,
+        129.0
+      ],
+      "sha256": "2a1f90d18e596b32fc4bbb5f99b6e69ded308956ba366e231485c47071787728"
+    },
+    {
+      "id": "mountain",
+      "url": "./assets/mountain.png",
+      "source": "art/k004/plates.py",
+      "logicalBounds": [
+        0,
+        0,
+        480,
+        259
+      ],
+      "alphaBounds": [
+        6,
+        6,
+        474,
+        253
+      ],
+      "anchorPixels": [
+        240.0,
+        129.5
+      ],
+      "sha256": "b904bd429677bf413891e85b6876fd646b59201e19bddd2a7390ca93d3848646"
+    },
+    {
+      "id": "water",
+      "url": "./assets/water.png",
+      "source": "art/k004/plates.py",
+      "logicalBounds": [
+        0,
+        0,
+        480,
+        184
+      ],
+      "alphaBounds": [
+        6,
+        6,
+        474,
+        178
+      ],
+      "anchorPixels": [
+        240.0,
+        92.0
+      ],
+      "sha256": "2b4c44fd9276e3388bbc1820475a58931343d08e8388460a1e092ca9ac1cc94c"
+    },
+    {
+      "id": "terrain",
+      "url": "./assets/terrain.png",
+      "source": "art/k004/plates.py",
+      "logicalBounds": [
+        0,
+        0,
+        480,
+        228
+      ],
+      "alphaBounds": [
+        6,
+        6,
+        474,
+        222
+      ],
+      "anchorPixels": [
+        240.0,
+        114.0
+      ],
+      "sha256": "33a6ba6a9735c5083fcaa7348cfa9677711511f0e9545e28b46ca268a2e47f56"
+    },
+    {
+      "id": "keep3d",
+      "url": "./assets/keep3d.png",
+      "source": "art/k004/keep.py",
+      "logicalBounds": [
+        0,
+        0,
+        420,
+        302
+      ],
+      "alphaBounds": [
+        6,
+        6,
+        414,
+        296
+      ],
+      "anchorPixels": [
+        210.0,
+        151.0
+      ],
+      "sha256": "6dcc0cdc00281a47e616e8bf468cdab793aa0bf56311aec06e738b0fce342ec4"
+    }
+  ]
+}
