@@ -14,3 +14,5 @@ Status: OPEN, READY, ACTIVE, REVIEW, BLOCKED, DONE. DONE nur mit Nachweisen. Lea
 | P10 | A06 Engine | OPEN | P02/P09 | src/persistence/, src/simulation/, public/sw* | Offline, Basiszeit und Zustand |
 | P11 | A07 QA | OPEN | P04–P10 | tests/, reports/ | T01–T14, echte Gerätedaten oder Blocker |
 A08 Reviewer: read-only Reviews je Paket, keine Selbstfreigabe. Lead darf Pfade vor Vergabe präzisieren; Überschneidungen explizit auflösen. Testdateien pro Spezialist nur im zugewiesenen Unterordner; QA besitzt übergreifende Tests.
+
+Startbasis e8bb7f8, Branches task/P01 bis task/P03 und task/P06. P02 zusätzlich .gitignore, index.html, eslint.config.js und tests/unit/bootstrap*. P03 ohne art/terrain/. P06 zusätzlich tests/unit/camera*. A00 integriert auf dev/kupfer und übernimmt dort Terrainmuster (art/terrain/, public/terrain/), P05/P07–10 als internen Testausschnitt einschließlich src/app/, index.html, vite.config.ts und P11 Desktopprüfungen. Kein historischer P04-Ersatz.
