@@ -45,3 +45,10 @@ Stand nach PR #7. K001 nachgewiesen. K002 in Arbeit. K003 für das technische Gr
 | P05a | A00 · scripts/plates/, src/render/, src/app/, src/ui/, Offlinekonfiguration und Tests | P04a, P03b | Beide Atlasplatten, Auswahl der Jahreszeit, Minikarte und Offlineprüfung |
 | P01b | A01 sources | institutionelle und datierte Ortsbelege | Nach Agentenlimit ausstehend |
 | P11a | A08 mapreview und A00 | integrierter Build | Unabhängige Geometrie- und Diffprüfung, Chromium-Läufe |
+
+## P01b · Vertiefte Ortsdossiers
+| Arbeitspaket | Zuständigkeit und Pfade | Abhängigkeit | Ergebnis |
+|---|---|---|---|
+| P01b-Recht | A01 dossiers · Erfurt und Meißen in data/history/, research/ | Stadtchronik und Biografien | 26b7973, örtliche Rechte und Dombau weiter offen |
+| P01b-Wirtschaft | A01 history · München, Krems und Venedig in data/history/ | Institutionelle Orts- und Regionalbelege | 0c62b97, vier eingeschränkte Wirtschaftsbelege |
+| P09a | A00 · src/ui/dossier.ts, src/app/, index.html, tests/e2e/atlas.py | Quellenregister und vorhandene Dossiers | 5a193ed, datierte Befunde mit einsehbaren Fundstellen |
