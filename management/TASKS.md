@@ -1,0 +1,16 @@
+# Aufgabenbestand
+Status: OPEN, READY, ACTIVE, REVIEW, BLOCKED, DONE. DONE nur mit Nachweisen. Lead pflegt diese Datei; Branch/Commit/Issue je Paket ergänzen.
+| ID | Owner | Status | Abhängigkeit | Schreibbereich | Ergebnis |
+|---|---|---|---|---|---|
+| P01 | A01 Historiker | READY | — | research/, data/history/ | 49 Ortsdossiers mit Belegen, Unsicherheiten und Rechten |
+| P02 | A04 Technik | READY | Schnittstellen A00 | package*, tsconfig*, vite*, src/app/, .github/workflows/ | lokaler Build, Testgerüst, keine Fremdrequests |
+| P03 | A02 Art | READY | Grafikhandbuch | art/, public/assets/ | kohärentes Original-Stilmuster, Assetmanifest, 2D/3D-Vergleich |
+| P04 | A03 Welt | OPEN | P01/P02 | scripts/geodata/, public/scenarios/ | validierte Geometrie, 49 Kandidaten, Routen |
+| P05 | A04 Renderer | OPEN | P02/P03/P04 | src/render/ | Layer, Culling, LOD, Kartenmodi |
+| P06 | A05 UX | OPEN | P02, Kameravertrag | src/input/ | Pan/Pinch/Tap, Cancel, Bounds |
+| P07 | A04 Renderer | OPEN | P05/P03 | src/render/settlements/ | drei Stadtgrößen, Labels, Auswahl |
+| P08 | A04 Renderer | OPEN | P05/P03 | src/render/animation/ | Wasser, Rauch, Heer, reduzierte Bewegung |
+| P09 | A05 UX | OPEN | P05/P06 | src/ui/ | funktionales HUD, Ortspanel, Pause |
+| P10 | A06 Engine | OPEN | P02/P09 | src/persistence/, src/simulation/, public/sw* | Offline, Basiszeit und Zustand |
+| P11 | A07 QA | OPEN | P04–P10 | tests/, reports/ | T01–T14, echte Gerätedaten oder Blocker |
+A08 Reviewer: read-only Reviews je Paket, keine Selbstfreigabe. Lead darf Pfade vor Vergabe präzisieren; Überschneidungen explizit auflösen. Testdateien pro Spezialist nur im zugewiesenen Unterordner; QA besitzt übergreifende Tests.
