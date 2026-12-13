@@ -36,3 +36,12 @@ Basis b96331b plus bce6f8e, Integration audit/001. K001 #1 A00 sicherte alle Ref
 | #6 | K006 A07/A08 nach Build | tests/e2e/, reports/qa/, lesendes Review | T01–14, drei Zoomstufen, Tag/Nacht und zwei Jahreszeiten sind verbindliche Freigabekriterien |
 
 Stand nach PR #7. K001 nachgewiesen. K002 in Arbeit. K003 für das technische Grundgerüst abgenommen. K004 Stilnachweis erbracht, Produktgrafik offen. K005 interner Testatlas. K006 Release blockiert. P04 ACTIVE umfasst ausschließlich die Testgeometrie. A00 ergänzt tests/unit/fixtures.test.ts, tests/e2e/map.py und stress.py, reports/qa/donau/, stress.jpg und den Ergebnisbericht. A07 besitzt tests/e2e/atlas.py und die übrigen QA-Nachweise.
+
+## Reliefatlas · Basis b306a8e
+| ID | Zuständigkeit und Pfade | Abhängigkeit | Ergebnis |
+|---|---|---|---|
+| P04a | A03 hydro und A00 · scripts/geodata/, src/data/physical.json | Natural Earth und gültige Projektion | 184 Flusslinien, 15 Seeringe, 54 Ringe der nördlichen Adria reproduziert |
+| P03b | A02 season und A00 · art/autumn/, öffentliche Varianten und Manifest | Originalgrafiken aus P03 | Zwei Herbstgrafiken und Vergleichstafel |
+| P05a | A00 · scripts/plates/, src/render/, src/app/, src/ui/, Offlinekonfiguration und Tests | P04a, P03b | Beide Atlasplatten, Auswahl der Jahreszeit, Minikarte und Offlineprüfung |
+| P01b | A01 sources | institutionelle und datierte Ortsbelege | Nach Agentenlimit ausstehend |
+| P11a | A08 mapreview und A00 | integrierter Build | Unabhängige Geometrie- und Diffprüfung, Chromium-Läufe |

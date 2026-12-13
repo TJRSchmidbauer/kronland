@@ -4,3 +4,6 @@
 49 datierte Ortsbefunde, 33 historische Namensformen, 47 erste politische Befunde und 43 Bauwerkseinträge für 39 Orte. Die Ortsanker sind Annäherungen. Für übergeordnete Herrschaft fehlen alle 49 vollständigen Zuordnungen. P04 bleibt für historische Geometrie gesperrt. Der Testatlas verwendet eigens berechnete Spielzellen.
 
 Keine Freigabe für 0.1. Die nächsten Schritte sind iPad-Profiling und Touchabnahme, quellenkritische Vertiefung der Rechtsverhältnisse und physische Geodaten. [Prüfbericht](../reports/AUDIT-001-RESULTS.md) · [Aufgaben](TASKS.md) · [Risiken](KNOWN-ISSUES.md) · [Übergaben](HANDOFF.md)
+
+## Reliefatlas
+Der Anwendungsstand f6513fc ergänzt moderne physische Orientierung aus Natural Earth, eigenständige Herbstgrafiken und eine Minikarte. Der Atlas rendert bei Bedarf. Der Donauausschnitt animiert weiterhin im laufenden Modus. Die Spielgebiete bleiben schematisch. [Testnachweise](../reports/qa/atlas-relief/README.md)

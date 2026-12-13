@@ -2,6 +2,7 @@
 import functools
 import http.server
 import json
+from os import getenv
 from pathlib import Path
 import shutil
 import subprocess
@@ -52,7 +53,7 @@ with tempfile.TemporaryDirectory() as tmp:
         }""")
         print('heap after',perf.send('Runtime.getHeapUsage'))
         print('350 cells, 60 zoom steps, ms p50/p95/max',intervals[29],intervals[56],intervals[-1])
-        page.screenshot(path='reports/qa/stress.jpg',quality=85)
+        page.screenshot(path=getenv('KRONLAND_STRESS_SHOT', 'reports/qa/stress.jpg'), quality=85)
         assert not errors,errors
         browser.close()
         server.shutdown()

@@ -22,3 +22,10 @@ Einzelübergaben protokollieren den Stand bei Abgabe. Spätere Korrekturen und T
 | [#4](https://github.com/TJRSchmidbauer/kronland/issues/4) | audit/art d382a0b | [Originale](../reports/handoffs/K004.md) |
 | [#5](https://github.com/TJRSchmidbauer/kronland/issues/5) | audit/001 2e09ab8 und ca58d3f | [Integration](../reports/handoffs/K005.md) |
 | [#6](https://github.com/TJRSchmidbauer/kronland/issues/6) | audit/qa 9c0b66c | [QA](../reports/qa/K006.md) und [Review](../reports/AUDIT-001-RESULTS.md) |
+
+## Reliefatlas · Fortsetzung von PR #7
+| Umfang | Commit | Nachweis |
+|---|---|---|
+| P03 und P04 | 0a74f3a | Sommer- und Herbstplatten, Originalvarianten und Naturdaten. [Reproduktion](../scripts/plates/README.md) |
+| P05, P09 und P10 | f6513fc | Statischer Atlas, interaktive Minikarte und Offlineprüfung für beide Kartenplatten |
+| P11 | siehe Bericht | [Atlasprüfung](../reports/qa/atlas-relief/README.md) |
