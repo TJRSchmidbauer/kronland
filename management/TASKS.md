@@ -23,3 +23,14 @@ Startbasis e8bb7f8, Branches task/P01 bis task/P03 und task/P06. P02 zusätzlich
 3. P10 Aktualisierungen, Storage-Verlust und Offline-Abbruch testen. P11 begleitet jede Integration und sperrt die Freigabe bis zur Geräteabnahme.
 
 A00 besitzt zusätzlich tests/unit/fixtures.test.ts, tests/e2e/map.py, public/seal*.png, src/persistence/offline.ts, README.md, docs/HISTORICAL-RESEARCH.md und die Übernahmekorrekturen an P01/P03 nach Übergabe. Nachweise im [Meilensteinbericht](../reports/M01.md).
+
+## Audit 001 · K001 bis K006
+Basis b96331b plus bce6f8e, Integration audit/001. K001 #1 A00 sicherte alle Refs in pre-audit.bundle und den uncommitteten P02-Downgradeversuch als separaten Patch. P06 node_modules ist nur ein Arbeitslink. Sol 6.2 in drei isolierten Worktrees, Node 24, Python/Pillow, Git, Chromium und Playwright vorhanden. Unabhängiges Review lesend.
+
+| Issue | Paket und Branch | Zusätzliche Pfade und Vertrag | Abnahme |
+|---|---|---|---|
+| #2 | K002 P01 audit/history | research/, data/history/, tests/unit/history*, reports/handoffs/K002.md. Schema 1 und stabile places[].id, position.longitude/latitude, reviewStatus erhalten | belegte Aussagen per sourceId, 49 Entwürfe validiert |
+| #3 | K003 P02 audit/build | package*, .github/workflows/, tests/unit/build*, reports/handoffs/K003.md. npm-Skripte stabil | sauberer Checkout, CI, lokale Ressourcen |
+| #4 | K004 P03 audit/art | art/ und public/assets/ ohne Altdateien, tests/unit/art*, reports/handoffs/K004.md. Transparente PNGs, Mitte als Anker, Dateinamen forest, mountain, water, terrain, keep3d | drei Vergleichsgrößen, Manifest, echter 3D-Export |
+| #5 | K005 A00 nach Vorleistungen | src/, index.html, public/scenarios/, scripts/geodata/, tests/unit/atlas*, reports/handoffs/K005.md. camera(canvas, change, tap), CSS-Pixel zu Welt 1536 × 1024, unveränderte Rückgabe zoom/center | Testatlas und P04–10 einzeln bewerten |
+| #6 | K006 A07/A08 nach Build | tests/e2e/, reports/qa/, lesendes Review | T01–14, drei Zoomstufen, Tag/Nacht und zwei Jahreszeiten sind verbindliche Freigabekriterien |
