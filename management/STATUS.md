@@ -1,4 +1,6 @@
 # Projektstatus · 13.12.2026
-[M01](../reports/M01.md) ist ein interner Grafiktest auf dev/kupfer, Softwarestand b221ef3. Drei auswählbare Orte, 49 Forschungsentwürfe. Der integrierte Produktionsbuild läuft in Desktop-Chromium. Keine historische oder technische Freigabe für 0.1. Main bleibt bei e8bb7f8.
+[PR #7](https://github.com/TJRSchmidbauer/kronland/pull/7) enthält die gesicherten lokalen Ergebnisse aus M01 und die Korrekturen zum [Audit 001](../reports/AUDIT-001.md). Auf audit/001 läuft der geprüfte Anwendungsstand ca58d3f mit zwei Kartenblättern. GitHub Actions hat den [Build mit Chromium-Prüfung](https://github.com/TJRSchmidbauer/kronland/actions/runs/49091228839) bestanden.
 
-Priorität haben Bildzeitprofil auf realem iPad, Stilvergleich und Quellenarbeit vor der geografischen Ausweitung. [Paketstatus](TASKS.md) · [Risiken](KNOWN-ISSUES.md) · [Übergaben](HANDOFF.md)
+49 datierte Ortsbefunde, 33 historische Namensformen, 47 erste politische Befunde und 43 Bauwerkseinträge für 39 Orte. Die Ortsanker sind Annäherungen. Für übergeordnete Herrschaft fehlen alle 49 vollständigen Zuordnungen. P04 bleibt für historische Geometrie gesperrt. Der Testatlas verwendet eigens berechnete Spielzellen.
+
+Keine Freigabe für 0.1. Die nächsten Schritte sind iPad-Profiling und Touchabnahme, quellenkritische Vertiefung der Rechtsverhältnisse und physische Geodaten. [Prüfbericht](../reports/AUDIT-001-RESULTS.md) · [Aufgaben](TASKS.md) · [Risiken](KNOWN-ISSUES.md) · [Übergaben](HANDOFF.md)

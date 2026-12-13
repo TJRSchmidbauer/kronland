@@ -11,7 +11,7 @@ Mittelalterliche Globalstrategie für Browser und iPad. Eigenständige animierte
 - [Implementierungsplan 0.1](docs/IMPLEMENTATION-0.1.md)
 - [Entscheidungsregister](docs/DECISIONS.md)
 
-Interner Grafikprototyp mit drei auswählbaren Orten auf einer fiktiven Donaulandschaft. Historische Detailzuordnungen und Leistungsziele müssen validiert werden. Keine Übernahme von Originalmaterial aus Knights of Honor.
+Interner Grafikprototyp mit drei Orten auf einer fiktiven Donaulandschaft und 49 auswählbaren Ortsdossiers im Testatlas. Historische Detailzuordnungen und Leistungsziele müssen validiert werden. Keine Übernahme von Originalmaterial aus Knights of Honor.
 
 ## Entwicklung mit Codex
 
@@ -36,6 +36,10 @@ npm run preview -- --host 127.0.0.1
 
 Im Querformat http://127.0.0.1:4173/ öffnen. Die Karte mit einem Finger bewegen, mit zweien zoomen und eine Stadt antippen. Pause hält die Animationen an. Die farbigen Testgebiete sind frei erfunden. Es läuft keine strategische Simulation.
 
-Für die Entwicklung gibt es `npm run dev`. Offlinebetrieb nur mit dem Produktionsbuild auf localhost oder HTTPS prüfen. Nach „Offline bereit“ im selben Browserprofil offline neu öffnen. Der Desktop-Test benötigt Python mit Playwright und Chromium unter /usr/bin/chromium. Bei laufender Vorschau im zweiten Terminal `python tests/e2e/map.py` ausführen. Er aktualisiert die Vergleichsbilder in reports/screens/.
+Für die Entwicklung gibt es `npm run dev`. Offlinebetrieb nur mit dem Produktionsbuild auf localhost oder HTTPS prüfen. Nach „Offline bereit“ im selben Browserprofil offline neu öffnen. Der Desktop-Test benötigt Python mit Playwright und Chromium unter /usr/bin/chromium. Bei laufender Vorschau im zweiten Terminal `python tests/e2e/map.py` ausführen. Der Lauf aktualisiert reports/qa/donau/.
 
-[Prüfergebnisse und Grenzen](reports/M01.md) · [Datenstatus](research/README.md)
+[Prüfergebnisse und Grenzen](reports/AUDIT-001-RESULTS.md) · [Datenstatus](research/README.md)
+
+Über „Atlas · 49 Orte“ zum schematischen Kartenblatt wechseln. Im Ortsregister einen Eintrag wählen und im Panel „Ortsbeleg“ öffnen. „Herbst“ und „Nacht“ schalten die jeweilige Farbstudie ein und aus. Die [Grafiktafeln](art/k004/) vergleichen Illustration und Blender-Render.
+
+Bei laufender Vorschau prüft `python tests/e2e/atlas.py` zusätzlich alle Ortsdossiers und den Neustart nach WebGL-Verlust. Für beide Tests kann KRONLAND_URL die lokale Vorschauadresse ersetzen. `python tests/e2e/stress.py` baut einen separaten, temporären 350-Orte-Datensatz und startet einen eigenen lokalen Prüfserver.

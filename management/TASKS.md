@@ -3,9 +3,9 @@ Status: OPEN, READY, ACTIVE, REVIEW, BLOCKED, DONE. DONE nur mit Nachweisen. Lea
 | ID | Owner | Status | Abhängigkeit | Schreibbereich | Ergebnis |
 |---|---|---|---|---|---|
 | P01 | A01 Historiker | ACTIVE | — | research/, data/history/ | 49 Ortsdossiers mit Belegen, Unsicherheiten und Rechten |
-| P02 | A04 Technik | REVIEW | Schnittstellen A00 | package*, tsconfig*, vite*, src/app/, .github/workflows/ | lokaler Build, Testgerüst, keine Fremdrequests |
+| P02 | A04 Technik | DONE | Schnittstellen A00 | package*, tsconfig*, vite*, src/app/, .github/workflows/ | lokaler Build, Testgerüst, keine Fremdrequests |
 | P03 | A02 Art | ACTIVE | Grafikhandbuch | art/, public/assets/ | kohärentes Original-Stilmuster, Assetmanifest, 2D/3D-Vergleich |
-| P04 | A03 Welt | BLOCKED | P01/P02 | scripts/geodata/, public/scenarios/ | validierte Geometrie, 49 Kandidaten, Routen |
+| P04 | A03 Welt | ACTIVE | P01/P02 | scripts/geodata/, public/scenarios/ | validierte Geometrie, 49 Kandidaten, Routen |
 | P05 | A04 Renderer | ACTIVE | P02/P03/P04 | src/render/ | Layer, Culling, LOD, Kartenmodi |
 | P06 | A05 UX | REVIEW | P02, Kameravertrag | src/input/ | Pan/Pinch/Tap, Cancel, Bounds |
 | P07 | A04 Renderer | ACTIVE | P05/P03 | src/render/settlements/ | drei Stadtgrößen, Labels, Auswahl |
@@ -19,7 +19,7 @@ Startbasis e8bb7f8, Branches task/P01 bis task/P03 und task/P06. P02 zusätzlich
 
 ## Reihenfolge nach dem ersten Grafiktest
 1. P01 und P03 parallel weiterführen. Belegprüfung für Kelheim und Straubing, Abgleich der Stadtbilder mit datierten Bautypen und vorberechneter 3D-Variante.
-2. P04 wartet auf geprüfte Daten und Geometrieschema. P05 und P07–09 verwenden bis dahin ausschließlich eine Testszene. P06 auf Safari prüfen, P02 in CI bestätigen.
+2. Die historische P04-Freigabe wartet auf geprüfte Daten. P05 und P07–09 verwenden bis dahin ausschließlich eine Testszene. P06 auf Safari prüfen und den CI-Starttest beibehalten.
 3. P10 Aktualisierungen, Storage-Verlust und Offline-Abbruch testen. P11 begleitet jede Integration und sperrt die Freigabe bis zur Geräteabnahme.
 
 A00 besitzt zusätzlich tests/unit/fixtures.test.ts, tests/e2e/map.py, public/seal*.png, src/persistence/offline.ts, README.md, docs/HISTORICAL-RESEARCH.md und die Übernahmekorrekturen an P01/P03 nach Übergabe. Nachweise im [Meilensteinbericht](../reports/M01.md).
@@ -34,3 +34,5 @@ Basis b96331b plus bce6f8e, Integration audit/001. K001 #1 A00 sicherte alle Ref
 | #4 | K004 P03 audit/art | art/ und public/assets/ ohne Altdateien, tests/unit/art*, reports/handoffs/K004.md. Transparente PNGs, Mitte als Anker, Dateinamen forest, mountain, water, terrain, keep3d | drei Vergleichsgrößen, Manifest, echter 3D-Export |
 | #5 | K005 A00 nach Vorleistungen | src/, index.html, public/scenarios/, scripts/geodata/, tests/unit/atlas*, reports/handoffs/K005.md. camera(canvas, change, tap), CSS-Pixel zu Welt 1536 × 1024, unveränderte Rückgabe zoom/center | Testatlas und P04–10 einzeln bewerten |
 | #6 | K006 A07/A08 nach Build | tests/e2e/, reports/qa/, lesendes Review | T01–14, drei Zoomstufen, Tag/Nacht und zwei Jahreszeiten sind verbindliche Freigabekriterien |
+
+Stand nach PR #7. K001 nachgewiesen. K002 in Arbeit. K003 für das technische Grundgerüst abgenommen. K004 Stilnachweis erbracht, Produktgrafik offen. K005 interner Testatlas. K006 Release blockiert. P04 ACTIVE umfasst ausschließlich die Testgeometrie. A00 ergänzt tests/unit/fixtures.test.ts, tests/e2e/map.py und stress.py, reports/qa/donau/, stress.jpg und den Ergebnisbericht. A07 besitzt tests/e2e/atlas.py und die übrigen QA-Nachweise.

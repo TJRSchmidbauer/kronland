@@ -12,3 +12,13 @@ Vorlage: ID; Agent/Rolle (tatsächlich verwendet); Basis-SHA; Branch/Commit; Sco
 | A00 und A08 | dev/kupfer | [Bericht](../reports/M01.md) | Integration und unabhängiges Review, keine Freigabe |
 
 Einzelübergaben protokollieren den Stand bei Abgabe. Spätere Korrekturen und Testergebnisse stehen im Meilensteinbericht.
+
+## Audit 001 · PR #7
+| Issue | Branch und Commits | Nachweis |
+|---|---|---|
+| [#1](https://github.com/TJRSchmidbauer/kronland/issues/1) | audit/001 fb003ee | [Sicherung und Schnittstellen](TASKS.md) |
+| [#2](https://github.com/TJRSchmidbauer/kronland/issues/2) | audit/history 2545dc2 | [Dossiers](../reports/handoffs/K002.md) |
+| [#3](https://github.com/TJRSchmidbauer/kronland/issues/3) | audit/build 38f2e7c | [CI](../reports/handoffs/K003.md) |
+| [#4](https://github.com/TJRSchmidbauer/kronland/issues/4) | audit/art d382a0b | [Originale](../reports/handoffs/K004.md) |
+| [#5](https://github.com/TJRSchmidbauer/kronland/issues/5) | audit/001 2e09ab8 und ca58d3f | [Integration](../reports/handoffs/K005.md) |
+| [#6](https://github.com/TJRSchmidbauer/kronland/issues/6) | audit/qa 9c0b66c | [QA](../reports/qa/K006.md) und [Review](../reports/AUDIT-001-RESULTS.md) |
