@@ -180,3 +180,16 @@ select {
 #lost[hidden] {
   display: none;
 }
+#evidence {
+  border-block: 1px solid #c0a16b66;
+  padding: 12px 0;
+  margin: 0 0 12px;
+}
+details {
+  font-size: 14px;
+  color: #dfc899;
+}
+summary {
+  cursor: pointer;
+  line-height: 44px;
+}

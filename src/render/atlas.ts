@@ -13,6 +13,13 @@ export async function atlas() {
   const paper = layer.addChild(
     new Graphics().rect(0, 0, 1536, 1024).fill(0xd8c9a6),
   );
+  // Fine, deterministic engraving marks; decorative and independent of territory.
+  for (let i = 0; i < 1800; i++) {
+    const x = (i * 107.33) % 1536,
+      y = (i * 721.719) % 1024;
+    paper.moveTo(x, y).lineTo(x + 5 + 6 * Math.cos(y * 0.11), y - 2);
+  }
+  paper.stroke({ width: 1, alpha: 0.14, color: 0x544b3b });
   // Generalised hand-drawn corridors for orientation only.
   for (const river of [
     [
@@ -61,7 +68,7 @@ export async function atlas() {
     paper.stroke({ color: 0x78979c, width: 5, cap: "round", join: "round" });
   }
   const textures = await Promise.all(
-    ["forest", "mountain", "small"].map((file) =>
+    ["forest", "mountain", "small", "terrain", "medium", "large"].map((file) =>
       Assets.load<Texture>("./assets/" + file + ".png"),
     ),
   );
@@ -70,7 +77,9 @@ export async function atlas() {
     const x = alpine ? 155 + i * 34 : 90 + ((i * 193) % 1360);
     const y = alpine ? 658 + Math.sin(i * 0.35) * 28 : 100 + ((i * 317) % 789);
     if (sites.some((s) => Math.hypot(s.x - x, s.y - y) < 48)) continue;
-    const s = layer.addChild(new Sprite(textures[alpine ? 1 : 0]));
+    const s = layer.addChild(
+      new Sprite(textures[alpine ? 1 : i % 3 === 0 ? 3 : 0]),
+    );
     s.position.set(x, y);
     s.anchor.set(0.5);
     s.scale.set((alpine ? 88 : 52) / s.width);
@@ -91,10 +100,23 @@ export async function atlas() {
   const marker = layer.addChild(new Graphics());
   let selected = -1;
   const symbols = sites.map(({ x, y, place }) => {
-    const icon = layer.addChild(new Sprite(textures[2]));
+    const capital = ["wien", "prag", "regensburg", "mailand"].includes(
+      place.id,
+    );
+    const hub = [
+      "nuernberg",
+      "buda",
+      "venedig",
+      "breslau",
+      "krakau",
+      "augsburg",
+    ].includes(place.id);
+    const icon = layer.addChild(
+      new Sprite(textures[capital ? 5 : hub ? 4 : 2]),
+    );
     icon.anchor.set(0.5);
     icon.position.set(x, y);
-    icon.scale.set(35 / icon.width);
+    icon.scale.set((capital ? 57 : hub ? 44 : 33) / icon.width);
     const label = layer.addChild(
       new Text({
         text: place.name,
@@ -125,9 +147,9 @@ export async function atlas() {
       label.visible = false;
       if (!icon.visible) continue;
       label.scale.set(Math.min(1.3, 1 / z));
-      label.position.set(icon.x, icon.y + 12);
+      label.position.set(icon.x, icon.y + icon.height * 0.48);
       const w = (label.width * z) / 2;
-      const cy = y + 12 * z;
+      const cy = y + icon.height * 0.48 * z;
       if (
         i !== selected &&
         ((z < 1.1 && i % 3 !== 0) ||
