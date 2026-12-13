@@ -58,7 +58,16 @@
           "reviewStatus": "Für 1250 ausgeschlossen."
         }
       ],
-      "economicProfiles": [],
+      "economicProfiles": [
+        {
+          "value": "Markt- und Handelsplatz vor dem Ausbau zur herzoglichen Residenz",
+          "validity": "1158 als Marktort in der städtischen Chronik eingeordnet. Ausbau zum herzoglichen Amtssitz ab 1255.",
+          "confidence": "belegt",
+          "sourceId": "stadt-muenchen-stadtgeschichte",
+          "locator": "München im Mittelalter, Einleitung und Jahreseintrag 1255",
+          "reviewStatus": "Städtische Überblicksdarstellung. Waren, Marktumfang und konkrete Rechte am Stichtag bleiben offen."
+        }
+      ],
       "planningSourceId": "kronland-planning",
       "researchQuestion": "Markt, Isarübergang und Zuständigkeit nach dem Augsburger Schied prüfen.",
       "researchEditor": "A01",
@@ -2032,7 +2041,16 @@
           "reviewStatus": "Baufortschritt 1250 offen; barocke Ausgestaltung später."
         }
       ],
-      "economicProfiles": [],
+      "economicProfiles": [
+        {
+          "value": "Weinbau im regionalen Umfeld zwischen Melk und Krems",
+          "validity": "UNESCO verortet den Beginn des klösterlichen Anbaus an den Hängen der Wachau um 800 und beschreibt die weitere Entwicklung über Jahrhunderte.",
+          "confidence": "belegt",
+          "sourceId": "unesco-wachau-weinbau",
+          "locator": "Outstanding Universal Value, Brief synthesis, Absätze 1–2",
+          "reviewStatus": "Regionaler Beleg für die Wachau. Die Stadt Krems, ihre Weinproduktion und ihr Weinhandel am Stichtag brauchen eigene Belege."
+        }
+      ],
       "planningSourceId": "kronland-planning",
       "researchQuestion": "Krems und Stein am Donausystem unterscheiden. Weinwirtschaft, Rechtsstellung und Kontrolle belegen.",
       "researchEditor": "A01",
@@ -2676,7 +2694,24 @@
           "reviewStatus": "Spätere Erweiterungen und heutige Tore gesondert prüfen."
         }
       ],
-      "economicProfiles": [],
+      "economicProfiles": [
+        {
+          "value": "Seemacht mit überregionalem Handel",
+          "validity": "Aufstieg zur Seemacht seit dem 10. Jahrhundert. Die UNESCO beschreibt Handelsmärkte im Zusammenhang mit der späteren Ausdehnung Venedigs.",
+          "confidence": "belegt",
+          "sourceId": "unesco-venedig-lagune",
+          "locator": "Outstanding Universal Value, Brief synthesis, Absätze 1–3",
+          "reviewStatus": "Mittelalterliches Handelsprofil auf Ebene der Stadt und Lagune. Umfang, einzelne Routen und Waren um 1250 bleiben offen."
+        },
+        {
+          "value": "Byzantinische Handelsprivilegien für venezianische Kaufleute",
+          "validity": "Erwerb im 10. und 11. Jahrhundert laut Überblick des Metropolitan Museum of Art.",
+          "confidence": "belegt",
+          "sourceId": "met-venedig-handel",
+          "locator": "Absatz zu den frühen Verbindungen mit Byzanz und den Handelsprivilegien",
+          "reviewStatus": "Vorgeschichte des Seehandels. Die rechtliche Lage nach 1204 und die Geltung einzelner Privilegien 1250 bleiben offen."
+        }
+      ],
       "planningSourceId": "kronland-planning",
       "researchQuestion": "Dogenamt, Kommune und Seehandel prüfen. Bauphasen am Markusplatz unterscheiden.",
       "researchEditor": "A01",

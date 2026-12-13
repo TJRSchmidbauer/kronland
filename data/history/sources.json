@@ -56,6 +56,42 @@
       "rights": "Rechte an Text und Abbildungen offen. Nur Referenz und eigene Zusammenfassung erfasst."
     },
     {
+      "id": "stadt-muenchen-stadtgeschichte",
+      "title": "Landeshauptstadt München: Stadtgeschichte",
+      "location": "https://stadt.muenchen.de/infos/stadtgeschichte.html",
+      "locator": "München im Mittelalter, Einleitung und Jahreseintrag 1255",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Quelle gelesen und Wirtschaftsangabe mit der Fundstelle abgeglichen.",
+      "rights": "Rechte an Text und Abbildungen offen. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "unesco-wachau-weinbau",
+      "title": "UNESCO World Heritage Centre: Wachau Cultural Landscape",
+      "location": "https://whc.unesco.org/en/list/970/",
+      "locator": "Outstanding Universal Value, Brief synthesis, Absätze 1–2",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Quelle gelesen und Wirtschaftsangabe mit der Fundstelle abgeglichen.",
+      "rights": "Rechte an Text und Abbildungen offen. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "unesco-venedig-lagune",
+      "title": "UNESCO World Heritage Centre: Venice and its Lagoon",
+      "location": "https://whc.unesco.org/en/list/394/",
+      "locator": "Outstanding Universal Value, Brief synthesis, Absätze 1–3",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Quelle gelesen und Wirtschaftsangabe mit der Fundstelle abgeglichen.",
+      "rights": "Rechte an Text und Abbildungen offen. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
+      "id": "met-venedig-handel",
+      "title": "Metropolitan Museum of Art: Venice and the Islamic World, 828–1797",
+      "location": "https://www.metmuseum.org/essays/venice-and-the-islamic-world-828-1797",
+      "locator": "Absatz zu den frühen Verbindungen mit Byzanz und den Handelsprivilegien",
+      "accessedOn": "2026-12-13",
+      "reviewStatus": "Quelle gelesen und Wirtschaftsangabe mit der Fundstelle abgeglichen.",
+      "rights": "Rechte an Text und Abbildungen offen. Nur Referenz und Fakten in eigener Formulierung erfasst."
+    },
+    {
       "id": "wp-muenchen",
       "title": "Deutschsprachige Wikipedia: München",
       "location": "https://de.wikipedia.org/w/index.php?oldid=272843523",
